@@ -1,0 +1,5751 @@
+{
+  "data_path_base": "bank_root",
+  "generator_sha256": "da0dd4abe239fdd29a50e382f17c776f6806513b6becca35aaf79917b673078c",
+  "group_counts": {
+    "composition": 16,
+    "constants": 16,
+    "control": 16,
+    "coupling": 16,
+    "diversity": 16,
+    "rational": 16
+  },
+  "independent_unit": "formula_family",
+  "n_families": 24,
+  "n_tasks": 96,
+  "operator_profile": {
+    "binary": [
+      "+",
+      "-",
+      "*",
+      "/"
+    ],
+    "unary": [
+      "sin",
+      "cos",
+      "exp",
+      "log",
+      "sqrt"
+    ]
+  },
+  "schema_version": "gpsr-bank-v1",
+  "spec_sha256": "4d477a396fc6b892c91ddc9378f7080380d14b9e3b104a81a7357197c164c2be",
+  "split": "blind",
+  "tasks": [
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -1.875,
+            1.875
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -1.5,
+            1.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F01",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "control",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "2*x1**4 + 1",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "x1**4"
+      ],
+      "task_id": "R10B001",
+      "template": "a*x1**4+b"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.37,
+        "b": -0.79
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -1.875,
+            1.875
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -1.5,
+            1.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F01",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "control",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "137*x1**4/100 - 79/100",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "x1**4"
+      ],
+      "task_id": "R10B002",
+      "template": "a*x1**4+b"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -1.875,
+            1.875
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -1.5,
+            1.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F01",
+      "feature_source_indices": [
+        2,
+        0,
+        1
+      ],
+      "group": "control",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "2*x2**4 + 1",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "x2**4"
+      ],
+      "task_id": "R10B003",
+      "template": "a*x1**4+b"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.37,
+        "b": -0.79
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -1.875,
+            1.875
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -1.5,
+            1.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F01",
+      "feature_source_indices": [
+        2,
+        0,
+        1
+      ],
+      "group": "control",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "137*x2**4/100 - 79/100",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "x2**4"
+      ],
+      "task_id": "R10B004",
+      "template": "a*x1**4+b"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F02",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "control",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "x1**2*x2 + 2*x2**2",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "x2**2",
+        "x1**2*x2"
+      ],
+      "task_id": "R10B005",
+      "template": "a*x1*x1+b*x1*x2*x2"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.43,
+        "b": -0.81
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F02",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "control",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "-81*x1**2*x2/100 + 143*x2**2/100",
+      "reference_tree_nodes": 13,
+      "substructures": [
+        "x2**2",
+        "x1**2*x2"
+      ],
+      "task_id": "R10B006",
+      "template": "a*x1*x1+b*x1*x2*x2"
+    },
+    {
+      "active_feature_names": [
+        "x2",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F02",
+      "feature_source_indices": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "group": "control",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "x2**2*x4 + 2*x4**2",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "x4**2",
+        "x2**2*x4"
+      ],
+      "task_id": "R10B007",
+      "template": "a*x1*x1+b*x1*x2*x2"
+    },
+    {
+      "active_feature_names": [
+        "x2",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.43,
+        "b": -0.81
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F02",
+      "feature_source_indices": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "group": "control",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "-81*x2**2*x4/100 + 143*x4**2/100",
+      "reference_tree_nodes": 13,
+      "substructures": [
+        "x4**2",
+        "x2**2*x4"
+      ],
+      "task_id": "R10B008",
+      "template": "a*x1*x1+b*x1*x2*x2"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F03",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "control",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "2*sqrt(x1**2 + x1)",
+      "reference_tree_nodes": 8,
+      "substructures": [
+        "x1**2 + x1"
+      ],
+      "task_id": "R10B009",
+      "template": "a*sqrt(x1*x1+b*x1)"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.53,
+        "b": 0.73
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F03",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "control",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "153*sqrt(x1**2 + 73*x1/100)/100",
+      "reference_tree_nodes": 10,
+      "substructures": [
+        "x1**2 + 73*x1/100"
+      ],
+      "task_id": "R10B010",
+      "template": "a*sqrt(x1*x1+b*x1)"
+    },
+    {
+      "active_feature_names": [
+        "x3"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F03",
+      "feature_source_indices": [
+        1,
+        2,
+        0
+      ],
+      "group": "control",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "2*sqrt(x3**2 + x3)",
+      "reference_tree_nodes": 8,
+      "substructures": [
+        "x3**2 + x3"
+      ],
+      "task_id": "R10B011",
+      "template": "a*sqrt(x1*x1+b*x1)"
+    },
+    {
+      "active_feature_names": [
+        "x3"
+      ],
+      "coefficients": {
+        "a": 1.53,
+        "b": 0.73
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F03",
+      "feature_source_indices": [
+        1,
+        2,
+        0
+      ],
+      "group": "control",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "153*sqrt(x3**2 + 73*x3/100)/100",
+      "reference_tree_nodes": 10,
+      "substructures": [
+        "x3**2 + 73*x3/100"
+      ],
+      "task_id": "R10B012",
+      "template": "a*sqrt(x1*x1+b*x1)"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F04",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "control",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "2*sin(x1/x2)",
+      "reference_tree_nodes": 8,
+      "substructures": [
+        "x1/x2"
+      ],
+      "task_id": "R10B013",
+      "template": "a*sin(x1/x2)"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.67
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F04",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "control",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "167*sin(x1/x2)/100",
+      "reference_tree_nodes": 8,
+      "substructures": [
+        "x1/x2"
+      ],
+      "task_id": "R10B014",
+      "template": "a*sin(x1/x2)"
+    },
+    {
+      "active_feature_names": [
+        "x3",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F04",
+      "feature_source_indices": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "group": "control",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "2*sin(x3/x4)",
+      "reference_tree_nodes": 8,
+      "substructures": [
+        "x3/x4"
+      ],
+      "task_id": "R10B015",
+      "template": "a*sin(x1/x2)"
+    },
+    {
+      "active_feature_names": [
+        "x3",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.67
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F04",
+      "feature_source_indices": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "group": "control",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "167*sin(x3/x4)/100",
+      "reference_tree_nodes": 8,
+      "substructures": [
+        "x3/x4"
+      ],
+      "task_id": "R10B016",
+      "template": "a*sin(x1/x2)"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F05",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "x1 + 2*sqrt(sin(2*x1) + 2)",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "sin(2*x1)",
+        "sqrt(sin(2*x1) + 2)"
+      ],
+      "task_id": "R10B017",
+      "template": "a*sqrt(b+sin(c*x1))+d*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.39,
+        "b": 1.87,
+        "c": 2.13,
+        "d": -0.37
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F05",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "-37*x1/100 + 139*sqrt(sin(213*x1/100) + 187/100)/100",
+      "reference_tree_nodes": 13,
+      "substructures": [
+        "sin(213*x1/100)",
+        "sqrt(sin(213*x1/100) + 187/100)"
+      ],
+      "task_id": "R10B018",
+      "template": "a*sqrt(b+sin(c*x1))+d*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F05",
+      "feature_source_indices": [
+        0,
+        1,
+        2
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "x1 + 2*sqrt(sin(2*x1) + 2)",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "sin(2*x1)",
+        "sqrt(sin(2*x1) + 2)"
+      ],
+      "task_id": "R10B019",
+      "template": "a*sqrt(b+sin(c*x1))+d*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.39,
+        "b": 1.87,
+        "c": 2.13,
+        "d": -0.37
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F05",
+      "feature_source_indices": [
+        0,
+        1,
+        2
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "-37*x1/100 + 139*sqrt(sin(213*x1/100) + 187/100)/100",
+      "reference_tree_nodes": 13,
+      "substructures": [
+        "sin(213*x1/100)",
+        "sqrt(sin(213*x1/100) + 187/100)"
+      ],
+      "task_id": "R10B020",
+      "template": "a*sqrt(b+sin(c*x1))+d*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F06",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "2*log(sqrt(x1) + x1 + 1)",
+      "reference_tree_nodes": 9,
+      "substructures": [
+        "sqrt(x1)",
+        "sqrt(x1) + x1 + 1"
+      ],
+      "task_id": "R10B021",
+      "template": "a*log(b+sqrt(x1)+c*x1)"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.47,
+        "b": 0.73,
+        "c": 0.83
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F06",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "147*log(sqrt(x1) + 83*x1/100 + 73/100)/100",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "sqrt(x1)",
+        "sqrt(x1) + 83*x1/100 + 73/100"
+      ],
+      "task_id": "R10B022",
+      "template": "a*log(b+sqrt(x1)+c*x1)"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F06",
+      "feature_source_indices": [
+        1,
+        0,
+        2
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "2*log(sqrt(x2) + x2 + 1)",
+      "reference_tree_nodes": 9,
+      "substructures": [
+        "sqrt(x2)",
+        "sqrt(x2) + x2 + 1"
+      ],
+      "task_id": "R10B023",
+      "template": "a*log(b+sqrt(x1)+c*x1)"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.47,
+        "b": 0.73,
+        "c": 0.83
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F06",
+      "feature_source_indices": [
+        1,
+        0,
+        2
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "147*log(sqrt(x2) + 83*x2/100 + 73/100)/100",
+      "reference_tree_nodes": 11,
+      "substructures": [
+        "sqrt(x2)",
+        "sqrt(x2) + 83*x2/100 + 73/100"
+      ],
+      "task_id": "R10B024",
+      "template": "a*log(b+sqrt(x1)+c*x1)"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 2,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F07",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "2*sqrt(exp(cos(2*x1)/2) + 1) + 1",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "cos(2*x1)",
+        "exp(cos(2*x1)/2)"
+      ],
+      "task_id": "R10B025",
+      "template": "a*sqrt(b+exp(c*cos(d*x1)))+e"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.59,
+        "b": 0.81,
+        "c": 0.67,
+        "d": 2.13,
+        "e": -0.31
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F07",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "159*sqrt(exp(67*cos(213*x1/100)/100) + 81/100)/100 - 31/100",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "cos(213*x1/100)",
+        "exp(67*cos(213*x1/100)/100)"
+      ],
+      "task_id": "R10B026",
+      "template": "a*sqrt(b+exp(c*cos(d*x1)))+e"
+    },
+    {
+      "active_feature_names": [
+        "x3"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 2,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F07",
+      "feature_source_indices": [
+        2,
+        1,
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "2*sqrt(exp(cos(2*x3)/2) + 1) + 1",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "cos(2*x3)",
+        "exp(cos(2*x3)/2)"
+      ],
+      "task_id": "R10B027",
+      "template": "a*sqrt(b+exp(c*cos(d*x1)))+e"
+    },
+    {
+      "active_feature_names": [
+        "x3"
+      ],
+      "coefficients": {
+        "a": 1.59,
+        "b": 0.81,
+        "c": 0.67,
+        "d": 2.13,
+        "e": -0.31
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F07",
+      "feature_source_indices": [
+        2,
+        1,
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "159*sqrt(exp(67*cos(213*x3/100)/100) + 81/100)/100 - 31/100",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "cos(213*x3/100)",
+        "exp(67*cos(213*x3/100)/100)"
+      ],
+      "task_id": "R10B028",
+      "template": "a*sqrt(b+exp(c*cos(d*x1)))+e"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F08",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "2*cos(2*exp(sqrt(x1 + 1)/2)) + 1",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "sqrt(x1 + 1)",
+        "exp(sqrt(x1 + 1)/2)"
+      ],
+      "task_id": "R10B029",
+      "template": "a*cos(b*exp(c*sqrt(x1+d)))+e"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.73,
+        "b": 2.13,
+        "c": 0.47,
+        "d": 0.79,
+        "e": -0.43
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F08",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "173*cos(213*exp(47*sqrt(x1 + 79/100)/100)/100)/100 - 43/100",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "sqrt(x1 + 79/100)",
+        "exp(47*sqrt(x1 + 79/100)/100)"
+      ],
+      "task_id": "R10B030",
+      "template": "a*cos(b*exp(c*sqrt(x1+d)))+e"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F08",
+      "feature_source_indices": [
+        0,
+        2,
+        1
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "2*cos(2*exp(sqrt(x1 + 1)/2)) + 1",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "sqrt(x1 + 1)",
+        "exp(sqrt(x1 + 1)/2)"
+      ],
+      "task_id": "R10B031",
+      "template": "a*cos(b*exp(c*sqrt(x1+d)))+e"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.73,
+        "b": 2.13,
+        "c": 0.47,
+        "d": 0.79,
+        "e": -0.43
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F08",
+      "feature_source_indices": [
+        0,
+        2,
+        1
+      ],
+      "group": "composition",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "173*cos(213*exp(47*sqrt(x1 + 79/100)/100)/100)/100 - 43/100",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "sqrt(x1 + 79/100)",
+        "exp(47*sqrt(x1 + 79/100)/100)"
+      ],
+      "task_id": "R10B032",
+      "template": "a*cos(b*exp(c*sqrt(x1+d)))+e"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 2,
+        "d": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F09",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "2*(x1 + x2)*cos(2*x2) + 1",
+      "reference_tree_nodes": 12,
+      "substructures": [
+        "x1 + x2",
+        "cos(2*x2)"
+      ],
+      "task_id": "R10B033",
+      "template": "a*(x1+b*x2)*cos(c*x1)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.37,
+        "b": 0.79,
+        "c": 2.13,
+        "d": -0.41
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F09",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "137*(79*x1/100 + x2)*cos(213*x2/100)/100 - 41/100",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "79*x1/100 + x2",
+        "cos(213*x2/100)"
+      ],
+      "task_id": "R10B034",
+      "template": "a*(x1+b*x2)*cos(c*x1)+d"
+    },
+    {
+      "active_feature_names": [
+        "x2",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 2,
+        "d": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F09",
+      "feature_source_indices": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "2*(x2 + x4)*cos(2*x4) + 1",
+      "reference_tree_nodes": 12,
+      "substructures": [
+        "x2 + x4",
+        "cos(2*x4)"
+      ],
+      "task_id": "R10B035",
+      "template": "a*(x1+b*x2)*cos(c*x1)+d"
+    },
+    {
+      "active_feature_names": [
+        "x2",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.37,
+        "b": 0.79,
+        "c": 2.13,
+        "d": -0.41
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F09",
+      "feature_source_indices": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "137*(79*x2/100 + x4)*cos(213*x4/100)/100 - 41/100",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "79*x2/100 + x4",
+        "cos(213*x4/100)"
+      ],
+      "task_id": "R10B036",
+      "template": "a*(x1+b*x2)*cos(c*x1)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ],
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F10",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "1 + 2*log(x1*x2 + 1)/(x2 + 1)",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "log(x1*x2 + 1)",
+        "x2 + 1"
+      ],
+      "task_id": "R10B037",
+      "template": "a*log(b+x1*x2)/(c+x2)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.61,
+        "b": 0.83,
+        "c": 0.73,
+        "d": -0.37
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ],
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F10",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "-37/100 + 161*log(x1*x2 + 83/100)/(100*(x2 + 73/100))",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "log(x1*x2 + 83/100)",
+        "x2 + 73/100"
+      ],
+      "task_id": "R10B038",
+      "template": "a*log(b+x1*x2)/(c+x2)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F10",
+      "feature_source_indices": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "1 + 2*log(x1*x4 + 1)/(x4 + 1)",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "log(x1*x4 + 1)",
+        "x4 + 1"
+      ],
+      "task_id": "R10B039",
+      "template": "a*log(b+x1*x2)/(c+x2)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.61,
+        "b": 0.83,
+        "c": 0.73,
+        "d": -0.37
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F10",
+      "feature_source_indices": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "-37/100 + 161*log(x1*x4 + 83/100)/(100*(x4 + 73/100))",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "log(x1*x4 + 83/100)",
+        "x4 + 73/100"
+      ],
+      "task_id": "R10B040",
+      "template": "a*log(b+x1*x2)/(c+x2)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F11",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "x1 + 2*sin(2*x1 + sqrt(x2 + 1))",
+      "reference_tree_nodes": 13,
+      "substructures": [
+        "sqrt(x2 + 1)",
+        "2*x1 + sqrt(x2 + 1)"
+      ],
+      "task_id": "R10B041",
+      "template": "a*sin(b*x1+c*sqrt(x2+d))+e*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.43,
+        "b": 2.13,
+        "c": 0.83,
+        "d": 0.73,
+        "e": -0.31
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F11",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "-31*x1/100 + 143*sin(213*x1/100 + 83*sqrt(x2 + 73/100)/100)/100",
+      "reference_tree_nodes": 17,
+      "substructures": [
+        "sqrt(x2 + 73/100)",
+        "213*x1/100 + 83*sqrt(x2 + 73/100)/100"
+      ],
+      "task_id": "R10B042",
+      "template": "a*sin(b*x1+c*sqrt(x2+d))+e*x1"
+    },
+    {
+      "active_feature_names": [
+        "x3",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F11",
+      "feature_source_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "x4 + 2*sin(2*x4 + sqrt(x3 + 1))",
+      "reference_tree_nodes": 13,
+      "substructures": [
+        "sqrt(x3 + 1)",
+        "2*x4 + sqrt(x3 + 1)"
+      ],
+      "task_id": "R10B043",
+      "template": "a*sin(b*x1+c*sqrt(x2+d))+e*x1"
+    },
+    {
+      "active_feature_names": [
+        "x3",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.43,
+        "b": 2.13,
+        "c": 0.83,
+        "d": 0.73,
+        "e": -0.31
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F11",
+      "feature_source_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "-31*x4/100 + 143*sin(213*x4/100 + 83*sqrt(x3 + 73/100)/100)/100",
+      "reference_tree_nodes": 17,
+      "substructures": [
+        "sqrt(x3 + 73/100)",
+        "213*x4/100 + 83*sqrt(x3 + 73/100)/100"
+      ],
+      "task_id": "R10B044",
+      "template": "a*sin(b*x1+c*sqrt(x2+d))+e*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F12",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "2*sqrt(exp(x2/2) + 1)*log(x1 + 1) + 1",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "sqrt(exp(x2/2) + 1)",
+        "log(x1 + 1)"
+      ],
+      "task_id": "R10B045",
+      "template": "a*sqrt(b+exp(c*x1))*log(x2+d)+e"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.57,
+        "b": 0.79,
+        "c": 0.67,
+        "d": 0.73,
+        "e": -0.41
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F12",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "157*sqrt(exp(67*x2/100) + 79/100)*log(x1 + 73/100)/100 - 41/100",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "sqrt(exp(67*x2/100) + 79/100)",
+        "log(x1 + 73/100)"
+      ],
+      "task_id": "R10B046",
+      "template": "a*sqrt(b+exp(c*x1))*log(x2+d)+e"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F12",
+      "feature_source_indices": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "2*sqrt(exp(x4/2) + 1)*log(x1 + 1) + 1",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "sqrt(exp(x4/2) + 1)",
+        "log(x1 + 1)"
+      ],
+      "task_id": "R10B047",
+      "template": "a*sqrt(b+exp(c*x1))*log(x2+d)+e"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.57,
+        "b": 0.79,
+        "c": 0.67,
+        "d": 0.73,
+        "e": -0.41
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F12",
+      "feature_source_indices": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "group": "coupling",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "157*sqrt(exp(67*x4/100) + 79/100)*log(x1 + 73/100)/100 - 41/100",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "sqrt(exp(67*x4/100) + 79/100)",
+        "log(x1 + 73/100)"
+      ],
+      "task_id": "R10B048",
+      "template": "a*sqrt(b+exp(c*x1))*log(x2+d)+e"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F13",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "1 + 2*cos(2*x1 + 1/2)/(x1 + 1)",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "2*x1 + 1/2",
+        "x1 + 1"
+      ],
+      "task_id": "R10B049",
+      "template": "a*cos(b*x1+c)/(d+x1)+e"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.71928364,
+        "b": 2.31928461,
+        "c": 0.47193826,
+        "d": 0.71382947,
+        "e": -0.81927364
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F13",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "-20481841/25000000 + 42982091*cos(231928461*x1/100000000 + 23596913/50000000)/(25000000*(x1 + 71382947/100000000))",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "231928461*x1/100000000 + 23596913/50000000",
+        "x1 + 71382947/100000000"
+      ],
+      "task_id": "R10B050",
+      "template": "a*cos(b*x1+c)/(d+x1)+e"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F13",
+      "feature_source_indices": [
+        1,
+        0,
+        2
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "1 + 2*cos(2*x2 + 1/2)/(x2 + 1)",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "2*x2 + 1/2",
+        "x2 + 1"
+      ],
+      "task_id": "R10B051",
+      "template": "a*cos(b*x1+c)/(d+x1)+e"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.71928364,
+        "b": 2.31928461,
+        "c": 0.47193826,
+        "d": 0.71382947,
+        "e": -0.81927364
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F13",
+      "feature_source_indices": [
+        1,
+        0,
+        2
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "-20481841/25000000 + 42982091*cos(231928461*x2/100000000 + 23596913/50000000)/(25000000*(x2 + 71382947/100000000))",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "231928461*x2/100000000 + 23596913/50000000",
+        "x2 + 71382947/100000000"
+      ],
+      "task_id": "R10B052",
+      "template": "a*cos(b*x1+c)/(d+x1)+e"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": -0.5,
+        "c": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -1.875,
+            1.875
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -1.5,
+            1.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F14",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "2*x1*exp(-x1**2/2) + 1",
+      "reference_tree_nodes": 12,
+      "substructures": [
+        "exp(-x1**2/2)"
+      ],
+      "task_id": "R10B053",
+      "template": "a*x1*exp(b*x1*x1)+c"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.83927164,
+        "b": -0.37192847,
+        "c": -0.31928461
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -1.875,
+            1.875
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -1.5,
+            1.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F14",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "45981791*x1*exp(-37192847*x1**2/100000000)/25000000 - 31928461/100000000",
+      "reference_tree_nodes": 12,
+      "substructures": [
+        "exp(-37192847*x1**2/100000000)"
+      ],
+      "task_id": "R10B054",
+      "template": "a*x1*exp(b*x1*x1)+c"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": -0.5,
+        "c": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -1.875,
+            1.875
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -1.5,
+            1.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F14",
+      "feature_source_indices": [
+        1,
+        0,
+        2
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "2*x2*exp(-x2**2/2) + 1",
+      "reference_tree_nodes": 12,
+      "substructures": [
+        "exp(-x2**2/2)"
+      ],
+      "task_id": "R10B055",
+      "template": "a*x1*exp(b*x1*x1)+c"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.83927164,
+        "b": -0.37192847,
+        "c": -0.31928461
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -1.875,
+            1.875
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -1.5,
+            1.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F14",
+      "feature_source_indices": [
+        1,
+        0,
+        2
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "45981791*x2*exp(-37192847*x2**2/100000000)/25000000 - 31928461/100000000",
+      "reference_tree_nodes": 12,
+      "substructures": [
+        "exp(-37192847*x2**2/100000000)"
+      ],
+      "task_id": "R10B056",
+      "template": "a*x1*exp(b*x1*x1)+c"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 16,
+        "d": 0.5,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F15",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "x1 + 2*log(x1 + 1)*cos(16*x1 + 1/2)",
+      "reference_tree_nodes": 15,
+      "substructures": [
+        "log(x1 + 1)",
+        "16*x1 + 1/2"
+      ],
+      "task_id": "R10B057",
+      "template": "a*log(x1+b)*cos(c*x1+d)+e*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.57381926,
+        "b": 0.71382947,
+        "c": 17.37192846,
+        "d": 0.37192846,
+        "e": -0.31928461
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F15",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "-31928461*x1/100000000 + 78690963*log(x1 + 71382947/100000000)*cos(868596423*x1/50000000 + 18596423/50000000)/50000000",
+      "reference_tree_nodes": 17,
+      "substructures": [
+        "log(x1 + 71382947/100000000)",
+        "868596423*x1/50000000 + 18596423/50000000"
+      ],
+      "task_id": "R10B058",
+      "template": "a*log(x1+b)*cos(c*x1+d)+e*x1"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 16,
+        "d": 0.5,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F15",
+      "feature_source_indices": [
+        2,
+        0,
+        1
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "x2 + 2*log(x2 + 1)*cos(16*x2 + 1/2)",
+      "reference_tree_nodes": 15,
+      "substructures": [
+        "log(x2 + 1)",
+        "16*x2 + 1/2"
+      ],
+      "task_id": "R10B059",
+      "template": "a*log(x1+b)*cos(c*x1+d)+e*x1"
+    },
+    {
+      "active_feature_names": [
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.57381926,
+        "b": 0.71382947,
+        "c": 17.37192846,
+        "d": 0.37192846,
+        "e": -0.31928461
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F15",
+      "feature_source_indices": [
+        2,
+        0,
+        1
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "-31928461*x2/100000000 + 78690963*log(x2 + 71382947/100000000)*cos(868596423*x2/50000000 + 18596423/50000000)/50000000",
+      "reference_tree_nodes": 17,
+      "substructures": [
+        "log(x2 + 71382947/100000000)",
+        "868596423*x2/50000000 + 18596423/50000000"
+      ],
+      "task_id": "R10B060",
+      "template": "a*log(x1+b)*cos(c*x1+d)+e*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 20,
+        "c": 1,
+        "d": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -0.03749999999999987,
+            1.3375
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.1,
+            1.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F16",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "x1 + 2*cos(20*x1**2 + x1)",
+      "reference_tree_nodes": 12,
+      "substructures": [
+        "20*x1**2 + x1"
+      ],
+      "task_id": "R10B061",
+      "template": "a*cos(b*x1*x1+c*x1)+d*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.73918264,
+        "b": 21.31928461,
+        "c": 1.37192846,
+        "d": -0.37192846
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -0.03749999999999987,
+            1.3375
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.1,
+            1.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F16",
+      "feature_source_indices": [
+        0
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 0,
+      "reference": "-18596423*x1/50000000 + 21739783*cos(2131928461*x1**2/100000000 + 68596423*x1/50000000)/12500000",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "2131928461*x1**2/100000000 + 68596423*x1/50000000"
+      ],
+      "task_id": "R10B062",
+      "template": "a*cos(b*x1*x1+c*x1)+d*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 20,
+        "c": 1,
+        "d": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -0.03749999999999987,
+            1.3375
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.1,
+            1.2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F16",
+      "feature_source_indices": [
+        0,
+        1,
+        2
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "x1 + 2*cos(20*x1**2 + x1)",
+      "reference_tree_nodes": 12,
+      "substructures": [
+        "20*x1**2 + x1"
+      ],
+      "task_id": "R10B063",
+      "template": "a*cos(b*x1*x1+c*x1)+d*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1"
+      ],
+      "coefficients": {
+        "a": 1.73918264,
+        "b": 21.31928461,
+        "c": 1.37192846,
+        "d": -0.37192846
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -0.03749999999999987,
+            1.3375
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.1,
+            1.2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F16",
+      "feature_source_indices": [
+        0,
+        1,
+        2
+      ],
+      "group": "constants",
+      "n_active_features": 1,
+      "n_distractors": 2,
+      "reference": "-18596423*x1/50000000 + 21739783*cos(2131928461*x1**2/100000000 + 68596423*x1/50000000)/12500000",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "2131928461*x1**2/100000000 + 68596423*x1/50000000"
+      ],
+      "task_id": "R10B064",
+      "template": "a*cos(b*x1*x1+c*x1)+d*x1"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F17",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "(2*x2 + 1)/(sqrt(x1 + 1) + 1)",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "2*x2 + 1",
+        "sqrt(x1 + 1) + 1"
+      ],
+      "task_id": "R10B065",
+      "template": "(a*x1+b)/(c+sqrt(x2+d))"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.37,
+        "b": -0.79,
+        "c": 0.83,
+        "d": 0.73
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F17",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "(137*x2/100 - 79/100)/(sqrt(x1 + 73/100) + 83/100)",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "137*x2/100 - 79/100",
+        "sqrt(x1 + 73/100) + 83/100"
+      ],
+      "task_id": "R10B066",
+      "template": "(a*x1+b)/(c+sqrt(x2+d))"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F17",
+      "feature_source_indices": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "(2*x1 + 1)/(sqrt(x3 + 1) + 1)",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "2*x1 + 1",
+        "sqrt(x3 + 1) + 1"
+      ],
+      "task_id": "R10B067",
+      "template": "(a*x1+b)/(c+sqrt(x2+d))"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 1.37,
+        "b": -0.79,
+        "c": 0.83,
+        "d": 0.73
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F17",
+      "feature_source_indices": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "(137*x1/100 - 79/100)/(sqrt(x3 + 73/100) + 83/100)",
+      "reference_tree_nodes": 14,
+      "substructures": [
+        "137*x1/100 - 79/100",
+        "sqrt(x3 + 73/100) + 83/100"
+      ],
+      "task_id": "R10B068",
+      "template": "(a*x1+b)/(c+sqrt(x2+d))"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 0.5,
+        "c": 1,
+        "d": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ],
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F18",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "1 + 2*exp(x1/2)/(x1*x2 + 1)",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "exp(x1/2)",
+        "x1*x2 + 1"
+      ],
+      "task_id": "R10B069",
+      "template": "a*exp(b*x1)/(c+x1*x2)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.61,
+        "b": 0.37,
+        "c": 0.81,
+        "d": -0.43
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ],
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F18",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "-43/100 + 161*exp(37*x1/100)/(100*(x1*x2 + 81/100))",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "exp(37*x1/100)",
+        "x1*x2 + 81/100"
+      ],
+      "task_id": "R10B070",
+      "template": "a*exp(b*x1)/(c+x1*x2)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 0.5,
+        "c": 1,
+        "d": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F18",
+      "feature_source_indices": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "1 + 2*exp(x1/2)/(x1*x3 + 1)",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "exp(x1/2)",
+        "x1*x3 + 1"
+      ],
+      "task_id": "R10B071",
+      "template": "a*exp(b*x1)/(c+x1*x2)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 1.61,
+        "b": 0.37,
+        "c": 0.81,
+        "d": -0.43
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F18",
+      "feature_source_indices": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "-43/100 + 161*exp(37*x1/100)/(100*(x1*x3 + 81/100))",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "exp(37*x1/100)",
+        "x1*x3 + 81/100"
+      ],
+      "task_id": "R10B072",
+      "template": "a*exp(b*x1)/(c+x1*x2)+d"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 0.25,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F19",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "1 + (sin(2*x2) + 2)/(exp(x1**2/4) + 1)",
+      "reference_tree_nodes": 19,
+      "substructures": [
+        "sin(2*x2) + 2",
+        "exp(x1**2/4) + 1"
+      ],
+      "task_id": "R10B073",
+      "template": "(a+sin(b*x1))/(c+exp(d*x2*x2))+e"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.53,
+        "b": 2.13,
+        "c": 0.87,
+        "d": 0.27193846,
+        "e": -0.41
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F19",
+      "feature_source_indices": [
+        1,
+        0
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "-41/100 + (sin(213*x2/100) + 153/100)/(exp(13596923*x1**2/50000000) + 87/100)",
+      "reference_tree_nodes": 19,
+      "substructures": [
+        "sin(213*x2/100) + 153/100",
+        "exp(13596923*x1**2/50000000) + 87/100"
+      ],
+      "task_id": "R10B074",
+      "template": "(a+sin(b*x1))/(c+exp(d*x2*x2))+e"
+    },
+    {
+      "active_feature_names": [
+        "x2",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 0.25,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F19",
+      "feature_source_indices": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "1 + (sin(2*x4) + 2)/(exp(x2**2/4) + 1)",
+      "reference_tree_nodes": 19,
+      "substructures": [
+        "sin(2*x4) + 2",
+        "exp(x2**2/4) + 1"
+      ],
+      "task_id": "R10B075",
+      "template": "(a+sin(b*x1))/(c+exp(d*x2*x2))+e"
+    },
+    {
+      "active_feature_names": [
+        "x2",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.53,
+        "b": 2.13,
+        "c": 0.87,
+        "d": 0.27193846,
+        "e": -0.41
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F19",
+      "feature_source_indices": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "-41/100 + (sin(213*x4/100) + 153/100)/(exp(13596923*x2**2/50000000) + 87/100)",
+      "reference_tree_nodes": 19,
+      "substructures": [
+        "sin(213*x4/100) + 153/100",
+        "exp(13596923*x2**2/50000000) + 87/100"
+      ],
+      "task_id": "R10B076",
+      "template": "(a+sin(b*x1))/(c+exp(d*x2*x2))+e"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F20",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "1 + 2*sqrt(log(x1 + 1) + 2)/(x2 + 1)",
+      "reference_tree_nodes": 17,
+      "substructures": [
+        "sqrt(log(x1 + 1) + 2)",
+        "x2 + 1"
+      ],
+      "task_id": "R10B077",
+      "template": "a*sqrt(b+log(x1+c))/(d+x2)+e"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2"
+      ],
+      "coefficients": {
+        "a": 1.47,
+        "b": 1.71,
+        "c": 0.83,
+        "d": 0.79,
+        "e": -0.37
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            0.25,
+            2.75
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            0.8,
+            3.2
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ]
+      },
+      "family_id": "R10B_F20",
+      "feature_source_indices": [
+        0,
+        1
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 0,
+      "reference": "-37/100 + 147*sqrt(log(x1 + 83/100) + 171/100)/(100*(x2 + 79/100))",
+      "reference_tree_nodes": 17,
+      "substructures": [
+        "sqrt(log(x1 + 83/100) + 171/100)",
+        "x2 + 79/100"
+      ],
+      "task_id": "R10B078",
+      "template": "a*sqrt(b+log(x1+c))/(d+x2)+e"
+    },
+    {
+      "active_feature_names": [
+        "x3",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F20",
+      "feature_source_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "1 + 2*sqrt(log(x4 + 1) + 2)/(x3 + 1)",
+      "reference_tree_nodes": 17,
+      "substructures": [
+        "sqrt(log(x4 + 1) + 2)",
+        "x3 + 1"
+      ],
+      "task_id": "R10B079",
+      "template": "a*sqrt(b+log(x1+c))/(d+x2)+e"
+    },
+    {
+      "active_feature_names": [
+        "x3",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.47,
+        "b": 1.71,
+        "c": 0.83,
+        "d": 0.79,
+        "e": -0.37
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.25,
+            2.75
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.5,
+            2.5
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F20",
+      "feature_source_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "group": "rational",
+      "n_active_features": 2,
+      "n_distractors": 2,
+      "reference": "-37/100 + 147*sqrt(log(x4 + 83/100) + 171/100)/(100*(x3 + 79/100))",
+      "reference_tree_nodes": 17,
+      "substructures": [
+        "sqrt(log(x4 + 83/100) + 171/100)",
+        "x3 + 79/100"
+      ],
+      "task_id": "R10B080",
+      "template": "a*sqrt(b+log(x1+c))/(d+x2)+e"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 2,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F21",
+      "feature_source_indices": [
+        1,
+        2,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 0,
+      "reference": "2*x3 + log(x2**2 + 1) + cos(2*x1)",
+      "reference_tree_nodes": 15,
+      "substructures": [
+        "2*x3",
+        "cos(2*x1)",
+        "log(x2**2 + 1)"
+      ],
+      "task_id": "R10B081",
+      "template": "a*x1+b*cos(c*x2)+d*log(e+x3*x3)"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 1.37,
+        "b": -0.91,
+        "c": 2.13,
+        "d": 1.17,
+        "e": 0.79
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F21",
+      "feature_source_indices": [
+        1,
+        2,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 0,
+      "reference": "137*x3/100 + 117*log(x2**2 + 79/100)/100 - 91*cos(213*x1/100)/100",
+      "reference_tree_nodes": 19,
+      "substructures": [
+        "137*x3/100",
+        "cos(213*x1/100)",
+        "log(x2**2 + 79/100)"
+      ],
+      "task_id": "R10B082",
+      "template": "a*x1+b*cos(c*x2)+d*log(e+x3*x3)"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x4",
+        "x5"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 2,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F21",
+      "feature_source_indices": [
+        1,
+        3,
+        4,
+        2,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 2,
+      "reference": "2*x5 + log(x4**2 + 1) + cos(2*x1)",
+      "reference_tree_nodes": 15,
+      "substructures": [
+        "2*x5",
+        "cos(2*x1)",
+        "log(x4**2 + 1)"
+      ],
+      "task_id": "R10B083",
+      "template": "a*x1+b*cos(c*x2)+d*log(e+x3*x3)"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x4",
+        "x5"
+      ],
+      "coefficients": {
+        "a": 1.37,
+        "b": -0.91,
+        "c": 2.13,
+        "d": 1.17,
+        "e": 0.79
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F21",
+      "feature_source_indices": [
+        1,
+        3,
+        4,
+        2,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 2,
+      "reference": "137*x5/100 + 117*log(x4**2 + 79/100)/100 - 91*cos(213*x1/100)/100",
+      "reference_tree_nodes": 19,
+      "substructures": [
+        "137*x5/100",
+        "cos(213*x1/100)",
+        "log(x4**2 + 79/100)"
+      ],
+      "task_id": "R10B084",
+      "template": "a*x1+b*cos(c*x2)+d*log(e+x3*x3)"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F22",
+      "feature_source_indices": [
+        2,
+        1,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 0,
+      "reference": "2*x3**2 + sqrt(x2 + 1) + 1/(x1**2 + 1)",
+      "reference_tree_nodes": 18,
+      "substructures": [
+        "x3**2",
+        "sqrt(x2 + 1)",
+        "x1**2 + 1"
+      ],
+      "task_id": "R10B085",
+      "template": "a*x1*x1+b*sqrt(x2+c)+d/(e+x3*x3)"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 1.53,
+        "b": -0.83,
+        "c": 0.71,
+        "d": 1.13,
+        "e": 0.79
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F22",
+      "feature_source_indices": [
+        2,
+        1,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 0,
+      "reference": "153*x3**2/100 - 83*sqrt(x2 + 71/100)/100 + 113/(100*(x1**2 + 79/100))",
+      "reference_tree_nodes": 22,
+      "substructures": [
+        "x3**2",
+        "sqrt(x2 + 71/100)",
+        "x1**2 + 79/100"
+      ],
+      "task_id": "R10B086",
+      "template": "a*x1*x1+b*sqrt(x2+c)+d/(e+x3*x3)"
+    },
+    {
+      "active_feature_names": [
+        "x2",
+        "x3",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F22",
+      "feature_source_indices": [
+        4,
+        1,
+        0,
+        2,
+        3
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 2,
+      "reference": "2*x3**2 + sqrt(x2 + 1) + 1/(x4**2 + 1)",
+      "reference_tree_nodes": 18,
+      "substructures": [
+        "x3**2",
+        "sqrt(x2 + 1)",
+        "x4**2 + 1"
+      ],
+      "task_id": "R10B087",
+      "template": "a*x1*x1+b*sqrt(x2+c)+d/(e+x3*x3)"
+    },
+    {
+      "active_feature_names": [
+        "x2",
+        "x3",
+        "x4"
+      ],
+      "coefficients": {
+        "a": 1.53,
+        "b": -0.83,
+        "c": 0.71,
+        "d": 1.13,
+        "e": 0.79
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ]
+        ]
+      },
+      "family_id": "R10B_F22",
+      "feature_source_indices": [
+        4,
+        1,
+        0,
+        2,
+        3
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 2,
+      "reference": "153*x3**2/100 - 83*sqrt(x2 + 71/100)/100 + 113/(100*(x4**2 + 79/100))",
+      "reference_tree_nodes": 22,
+      "substructures": [
+        "x3**2",
+        "sqrt(x2 + 71/100)",
+        "x4**2 + 79/100"
+      ],
+      "task_id": "R10B088",
+      "template": "a*x1*x1+b*sqrt(x2+c)+d/(e+x3*x3)"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F23",
+      "feature_source_indices": [
+        0,
+        2,
+        1
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 0,
+      "reference": "x3 + sqrt(x2 + 1) + 2*cos(2*x1 + x3)",
+      "reference_tree_nodes": 15,
+      "substructures": [
+        "cos(2*x1 + x3)",
+        "sqrt(x2 + 1)",
+        "x3"
+      ],
+      "task_id": "R10B089",
+      "template": "a*cos(b*x1+x2)+c*sqrt(x3+d)+e*x2"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 1.67,
+        "b": 2.13,
+        "c": -0.89,
+        "d": 0.81,
+        "e": 0.73
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F23",
+      "feature_source_indices": [
+        0,
+        2,
+        1
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 0,
+      "reference": "73*x3/100 - 89*sqrt(x2 + 81/100)/100 + 167*cos(213*x1/100 + x3)/100",
+      "reference_tree_nodes": 19,
+      "substructures": [
+        "cos(213*x1/100 + x3)",
+        "sqrt(x2 + 81/100)",
+        "73*x3/100"
+      ],
+      "task_id": "R10B090",
+      "template": "a*cos(b*x1+x2)+c*sqrt(x3+d)+e*x2"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x4",
+        "x5"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F23",
+      "feature_source_indices": [
+        1,
+        4,
+        3,
+        0,
+        2
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 2,
+      "reference": "x1 + sqrt(x5 + 1) + 2*cos(x1 + 2*x4)",
+      "reference_tree_nodes": 15,
+      "substructures": [
+        "cos(x1 + 2*x4)",
+        "sqrt(x5 + 1)",
+        "x1"
+      ],
+      "task_id": "R10B091",
+      "template": "a*cos(b*x1+x2)+c*sqrt(x3+d)+e*x2"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x4",
+        "x5"
+      ],
+      "coefficients": {
+        "a": 1.67,
+        "b": 2.13,
+        "c": -0.89,
+        "d": 0.81,
+        "e": 0.73
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            0.4999999999999998,
+            3.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            0.8,
+            3.2
+          ]
+        ]
+      },
+      "family_id": "R10B_F23",
+      "feature_source_indices": [
+        1,
+        4,
+        3,
+        0,
+        2
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 2,
+      "reference": "73*x1/100 - 89*sqrt(x5 + 81/100)/100 + 167*cos(x1 + 213*x4/100)/100",
+      "reference_tree_nodes": 19,
+      "substructures": [
+        "cos(x1 + 213*x4/100)",
+        "sqrt(x5 + 81/100)",
+        "73*x1/100"
+      ],
+      "task_id": "R10B092",
+      "template": "a*cos(b*x1+x2)+c*sqrt(x3+d)+e*x2"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 1,
+        "e": 2,
+        "f": 1
+      },
+      "condition": "simple_clean",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F24",
+      "feature_source_indices": [
+        1,
+        2,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 0,
+      "reference": "x2 + 2*log(exp(x3/2) + 1) + cos(2*x1)",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "log(exp(x3/2) + 1)",
+        "cos(2*x1)",
+        "x2"
+      ],
+      "task_id": "R10B093",
+      "template": "a*log(b+exp(c*x1))+d*cos(e*x2)+f*x3"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "coefficients": {
+        "a": 1.43,
+        "b": 0.87,
+        "c": 0.67,
+        "d": -0.91,
+        "e": 2.13,
+        "f": 1.13
+      },
+      "condition": "real_clean",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F24",
+      "feature_source_indices": [
+        1,
+        2,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 0,
+      "reference": "113*x2/100 + 143*log(exp(67*x3/100) + 87/100)/100 - 91*cos(213*x1/100)/100",
+      "reference_tree_nodes": 20,
+      "substructures": [
+        "log(exp(67*x3/100) + 87/100)",
+        "cos(213*x1/100)",
+        "113*x2/100"
+      ],
+      "task_id": "R10B094",
+      "template": "a*log(b+exp(c*x1))+d*cos(e*x2)+f*x3"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x5"
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 1,
+        "e": 2,
+        "f": 1
+      },
+      "condition": "simple_distractors",
+      "constant_type": "simple",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F24",
+      "feature_source_indices": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 2,
+      "reference": "x2 + 2*log(exp(x5/2) + 1) + cos(2*x1)",
+      "reference_tree_nodes": 16,
+      "substructures": [
+        "log(exp(x5/2) + 1)",
+        "cos(2*x1)",
+        "x2"
+      ],
+      "task_id": "R10B095",
+      "template": "a*log(b+exp(c*x1))+d*cos(e*x2)+f*x3"
+    },
+    {
+      "active_feature_names": [
+        "x1",
+        "x2",
+        "x5"
+      ],
+      "coefficients": {
+        "a": 1.43,
+        "b": 0.87,
+        "c": 0.67,
+        "d": -0.91,
+        "e": 2.13,
+        "f": 1.13
+      },
+      "condition": "real_distractors",
+      "constant_type": "real",
+      "domains": {
+        "probe_box": [
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ],
+          [
+            -2.5,
+            2.5
+          ]
+        ],
+        "probe_rule": "at_least_one_active_coordinate_outside_training_box",
+        "train_test": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2.0,
+            2.0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      },
+      "family_id": "R10B_F24",
+      "feature_source_indices": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "group": "diversity",
+      "n_active_features": 3,
+      "n_distractors": 2,
+      "reference": "113*x2/100 + 143*log(exp(67*x5/100) + 87/100)/100 - 91*cos(213*x1/100)/100",
+      "reference_tree_nodes": 20,
+      "substructures": [
+        "log(exp(67*x5/100) + 87/100)",
+        "cos(213*x1/100)",
+        "113*x2/100"
+      ],
+      "task_id": "R10B096",
+      "template": "a*log(b+exp(c*x1))+d*cos(e*x2)+f*x3"
+    }
+  ]
+}

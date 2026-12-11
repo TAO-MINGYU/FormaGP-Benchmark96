@@ -1,0 +1,102 @@
+[
+  {
+    "name": "AriaCsvParser",
+    "version": "4965c9f320d157c15bc1f5a6243de116a4caf101",
+    "url": "https://codeload.github.com/AriaFallah/csv-parser/tar.gz/4965c9f320d157c15bc1f5a6243de116a4caf101"
+  },
+  {
+    "name": "Eigen3",
+    "version": "3.4.0",
+    "url": "https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.tar.gz"
+  },
+  {
+    "name": "eve",
+    "version": "2cb833a3e0abfe25b78ec6cff51a9b50a9da49a7",
+    "url": "https://codeload.github.com/jfalcou/eve/tar.gz/2cb833a3e0abfe25b78ec6cff51a9b50a9da49a7"
+  },
+  {
+    "name": "fluky",
+    "version": "19320e7499cf0958268dc11fec28a6e41ac332e4",
+    "url": "https://codeload.github.com/foolnotion/fluky/tar.gz/19320e7499cf0958268dc11fec28a6e41ac332e4"
+  },
+  {
+    "name": "vstat",
+    "version": "cd753d0467ccc96389fb969551eccceca97f38d1",
+    "url": "https://codeload.github.com/heal-research/vstat/tar.gz/cd753d0467ccc96389fb969551eccceca97f38d1"
+  },
+  {
+    "name": "FastFloat",
+    "version": "50a80a73ab2ab256ba1c3bf86923ddd8b4202bc7",
+    "url": "https://codeload.github.com/fastfloat/fast_float/tar.gz/50a80a73ab2ab256ba1c3bf86923ddd8b4202bc7"
+  },
+  {
+    "name": "pratt-parser",
+    "version": "2e0b13615c6ff1fb6381c0ac87796932b326bc89",
+    "url": "https://codeload.github.com/foolnotion/pratt-parser-calculator/tar.gz/2e0b13615c6ff1fb6381c0ac87796932b326bc89"
+  },
+  {
+    "name": "unordered_dense",
+    "version": "v4.5.0",
+    "url": "https://codeload.github.com/martinus/unordered_dense/tar.gz/v4.5.0"
+  },
+  {
+    "name": "cpp-sort",
+    "version": "1.17.0",
+    "url": "https://codeload.github.com/Morwenn/cpp-sort/tar.gz/1.17.0"
+  },
+  {
+    "name": "fmt",
+    "version": "12.1.0",
+    "url": "https://codeload.github.com/fmtlib/fmt/tar.gz/12.1.0"
+  },
+  {
+    "name": "Microsoft.GSL",
+    "version": "v4.2.0",
+    "url": "https://codeload.github.com/microsoft/GSL/tar.gz/v4.2.0"
+  },
+  {
+    "name": "tl-expected",
+    "version": "v1.3.1",
+    "url": "https://codeload.github.com/TartanLlama/expected/tar.gz/v1.3.1"
+  },
+  {
+    "name": "lbfgs",
+    "version": "a9b2a47da72a5544c8766d73bb1ef4e8d5550ca3",
+    "url": "https://codeload.github.com/foolnotion/lbfgs/tar.gz/a9b2a47da72a5544c8766d73bb1ef4e8d5550ca3"
+  },
+  {
+    "name": "Taskflow",
+    "version": "v3.9.0",
+    "url": "https://codeload.github.com/taskflow/taskflow/tar.gz/v3.9.0"
+  },
+  {
+    "name": "mdspan",
+    "version": "0e6a69dfe045acbb623003588a4aff844ea4b276",
+    "url": "https://codeload.github.com/kokkos/mdspan/tar.gz/0e6a69dfe045acbb623003588a4aff844ea4b276"
+  },
+  {
+    "name": "cpptrace",
+    "version": "v1.0.4",
+    "url": "https://codeload.github.com/jeremy-rifkin/cpptrace/tar.gz/v1.0.4"
+  },
+  {
+    "name": "libassert",
+    "version": "v2.2.1",
+    "url": "https://codeload.github.com/jeremy-rifkin/libassert/tar.gz/v2.2.1"
+  },
+  {
+    "name": "xxHash",
+    "version": "7aee8d0a341bb574f7c139c769e1db115b42cc3c",
+    "url": "https://codeload.github.com/Cyan4973/xxHash/tar.gz/7aee8d0a341bb574f7c139c769e1db115b42cc3c"
+  },
+  {
+    "name": "operon",
+    "version": "5a1c93769ca89a34c9a4fdc8948eecb413ae1f15",
+    "url": "https://codeload.github.com/heal-research/operon/tar.gz/5a1c93769ca89a34c9a4fdc8948eecb413ae1f15"
+  },
+  {
+    "name": "pyoperon",
+    "version": "621c9ae17882b83740ad2dbf1ef2e820f63469da",
+    "url": "https://codeload.github.com/heal-research/pyoperon/tar.gz/621c9ae17882b83740ad2dbf1ef2e820f63469da"
+  }
+]

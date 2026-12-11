@@ -1,0 +1,677 @@
+{
+  "checks": [
+    {
+      "finite": true,
+      "max_abs_y_probe": 25.71220415514111,
+      "reference_tree_nodes": 11,
+      "std_y_train": 2.70042240307647,
+      "task_id": "R10B001"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 16.137859846271663,
+      "reference_tree_nodes": 11,
+      "std_y_train": 1.8497893461073822,
+      "task_id": "R10B002"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 25.71220415514111,
+      "reference_tree_nodes": 11,
+      "std_y_train": 2.70042240307647,
+      "task_id": "R10B003"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 16.137859846271663,
+      "reference_tree_nodes": 11,
+      "std_y_train": 1.8497893461073822,
+      "task_id": "R10B004"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 27.60263350908951,
+      "reference_tree_nodes": 11,
+      "std_y_train": 3.3070240697936124,
+      "task_id": "R10B005"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 20.715246507166412,
+      "reference_tree_nodes": 13,
+      "std_y_train": 2.3707354902125624,
+      "task_id": "R10B006"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 27.60263350908951,
+      "reference_tree_nodes": 11,
+      "std_y_train": 3.3070240697936124,
+      "task_id": "R10B007"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 20.715246507166412,
+      "reference_tree_nodes": 13,
+      "std_y_train": 2.3707354902125624,
+      "task_id": "R10B008"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 7.9371866115987855,
+      "reference_tree_nodes": 8,
+      "std_y_train": 1.419775370930661,
+      "task_id": "R10B009"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.886970373846292,
+      "reference_tree_nodes": 10,
+      "std_y_train": 1.0756999670385343,
+      "task_id": "R10B010"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 7.9371866115987855,
+      "reference_tree_nodes": 8,
+      "std_y_train": 1.419775370930661,
+      "task_id": "R10B011"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.886970373846292,
+      "reference_tree_nodes": 10,
+      "std_y_train": 1.0756999670385343,
+      "task_id": "R10B012"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.9999974960732732,
+      "reference_tree_nodes": 8,
+      "std_y_train": 1.126599095155463,
+      "task_id": "R10B013"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.669997909221183,
+      "reference_tree_nodes": 8,
+      "std_y_train": 0.9407102444548116,
+      "task_id": "R10B014"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.9999974960732732,
+      "reference_tree_nodes": 8,
+      "std_y_train": 1.126599095155463,
+      "task_id": "R10B015"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.669997909221183,
+      "reference_tree_nodes": 8,
+      "std_y_train": 0.9407102444548116,
+      "task_id": "R10B016"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 4.5405608029531965,
+      "reference_tree_nodes": 11,
+      "std_y_train": 1.3798007614684893,
+      "task_id": "R10B017"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.210440840886181,
+      "reference_tree_nodes": 13,
+      "std_y_train": 0.5151124499810281,
+      "task_id": "R10B018"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 4.5405608029531965,
+      "reference_tree_nodes": 11,
+      "std_y_train": 1.3798007614684893,
+      "task_id": "R10B019"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.210440840886181,
+      "reference_tree_nodes": 13,
+      "std_y_train": 0.5151124499810281,
+      "task_id": "R10B020"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.7033833034386987,
+      "reference_tree_nodes": 9,
+      "std_y_train": 0.4488646444070508,
+      "task_id": "R10B021"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.5074808997611457,
+      "reference_tree_nodes": 11,
+      "std_y_train": 0.33625529598639414,
+      "task_id": "R10B022"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.7033833034386987,
+      "reference_tree_nodes": 9,
+      "std_y_train": 0.4488646444070508,
+      "task_id": "R10B023"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.5074808997611457,
+      "reference_tree_nodes": 11,
+      "std_y_train": 0.33625529598639414,
+      "task_id": "R10B024"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.9339719406186644,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.25670659092579656,
+      "task_id": "R10B025"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.090567372964829,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.2832855772694257,
+      "task_id": "R10B026"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.9339719406186644,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.25670659092579656,
+      "task_id": "R10B027"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.090567372964829,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.2832855772694257,
+      "task_id": "R10B028"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.7487649648439807,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.8912722752254048,
+      "task_id": "R10B029"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.955351964903241,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.7424580617174495,
+      "task_id": "R10B030"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.7487649648439807,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.8912722752254048,
+      "task_id": "R10B031"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.955351964903241,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.7424580617174495,
+      "task_id": "R10B032"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 9.0846970221969,
+      "reference_tree_nodes": 12,
+      "std_y_train": 2.5858417059873693,
+      "task_id": "R10B033"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.109514774899009,
+      "reference_tree_nodes": 14,
+      "std_y_train": 1.5312254817324273,
+      "task_id": "R10B034"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 9.0846970221969,
+      "reference_tree_nodes": 12,
+      "std_y_train": 2.5858417059873693,
+      "task_id": "R10B035"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.109514774899009,
+      "reference_tree_nodes": 14,
+      "std_y_train": 1.5312254817324273,
+      "task_id": "R10B036"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.3261153358427737,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.2237461497296978,
+      "task_id": "R10B037"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 0.8160007725120918,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.21941331153163904,
+      "task_id": "R10B038"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.3261153358427737,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.2237461497296978,
+      "task_id": "R10B039"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 0.8160007725120918,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.21941331153163904,
+      "task_id": "R10B040"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.906721344622231,
+      "reference_tree_nodes": 13,
+      "std_y_train": 1.8033376068248559,
+      "task_id": "R10B041"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.12139712902682,
+      "reference_tree_nodes": 17,
+      "std_y_train": 1.053761841653999,
+      "task_id": "R10B042"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.906721344622231,
+      "reference_tree_nodes": 13,
+      "std_y_train": 1.8033376068248559,
+      "task_id": "R10B043"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.12139712902682,
+      "reference_tree_nodes": 17,
+      "std_y_train": 1.053761841653999,
+      "task_id": "R10B044"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 7.280371649003595,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.8776624626320118,
+      "task_id": "R10B045"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.078994296995404,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.8076107133907371,
+      "task_id": "R10B046"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 7.280371649003595,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.8776624626320118,
+      "task_id": "R10B047"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.078994296995404,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.8076107133907371,
+      "task_id": "R10B048"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.864300426953257,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.4013493068369949,
+      "task_id": "R10B049"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 0.9042669227243031,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.5268390222059494,
+      "task_id": "R10B050"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.864300426953257,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.4013493068369949,
+      "task_id": "R10B051"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 0.9042669227243031,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.5268390222059494,
+      "task_id": "R10B052"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.973935355607218,
+      "reference_tree_nodes": 12,
+      "std_y_train": 0.9646061797827342,
+      "task_id": "R10B053"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.513939396233348,
+      "reference_tree_nodes": 12,
+      "std_y_train": 1.0129501304451192,
+      "task_id": "R10B054"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.973935355607218,
+      "reference_tree_nodes": 12,
+      "std_y_train": 0.9646061797827342,
+      "task_id": "R10B055"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 1.513939396233348,
+      "reference_tree_nodes": 12,
+      "std_y_train": 1.0129501304451192,
+      "task_id": "R10B056"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.345581758067077,
+      "reference_tree_nodes": 15,
+      "std_y_train": 1.4411706812928355,
+      "task_id": "R10B057"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.788135716446602,
+      "reference_tree_nodes": 17,
+      "std_y_train": 0.9136997769095128,
+      "task_id": "R10B058"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.345581758067077,
+      "reference_tree_nodes": 15,
+      "std_y_train": 1.4411706812928355,
+      "task_id": "R10B059"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.788135716446602,
+      "reference_tree_nodes": 17,
+      "std_y_train": 0.9136997769095128,
+      "task_id": "R10B060"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.2286502307183005,
+      "reference_tree_nodes": 12,
+      "std_y_train": 1.3978022004761606,
+      "task_id": "R10B061"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.200906466449643,
+      "reference_tree_nodes": 16,
+      "std_y_train": 1.2278042161400038,
+      "task_id": "R10B062"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.2286502307183005,
+      "reference_tree_nodes": 12,
+      "std_y_train": 1.3978022004761606,
+      "task_id": "R10B063"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.200906466449643,
+      "reference_tree_nodes": 16,
+      "std_y_train": 1.2278042161400038,
+      "task_id": "R10B064"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.673866606852927,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.8539718843794698,
+      "task_id": "R10B065"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.1373293761545735,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.6473353588398026,
+      "task_id": "R10B066"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.673866606852927,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.8539718843794698,
+      "task_id": "R10B067"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.1373293761545735,
+      "reference_tree_nodes": 14,
+      "std_y_train": 0.6473353588398026,
+      "task_id": "R10B068"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.52143269928002,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.4440259316792128,
+      "task_id": "R10B069"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.430928277796021,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.3231291954695672,
+      "task_id": "R10B070"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.52143269928002,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.4440259316792128,
+      "task_id": "R10B071"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.430928277796021,
+      "reference_tree_nodes": 16,
+      "std_y_train": 0.3231291954695672,
+      "task_id": "R10B072"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.499941591020089,
+      "reference_tree_nodes": 19,
+      "std_y_train": 0.3100893672133528,
+      "task_id": "R10B073"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 0.9414251495217889,
+      "reference_tree_nodes": 19,
+      "std_y_train": 0.3228929110873046,
+      "task_id": "R10B074"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.499941591020089,
+      "reference_tree_nodes": 19,
+      "std_y_train": 0.3100893672133528,
+      "task_id": "R10B075"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 0.9414251495217889,
+      "reference_tree_nodes": 19,
+      "std_y_train": 0.3228929110873046,
+      "task_id": "R10B076"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.9634513042389985,
+      "reference_tree_nodes": 17,
+      "std_y_train": 0.3728933811019116,
+      "task_id": "R10B077"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.117258784714475,
+      "reference_tree_nodes": 17,
+      "std_y_train": 0.3165125429199471,
+      "task_id": "R10B078"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 3.9634513042389985,
+      "reference_tree_nodes": 17,
+      "std_y_train": 0.3728933811019116,
+      "task_id": "R10B079"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 2.117258784714475,
+      "reference_tree_nodes": 17,
+      "std_y_train": 0.3165125429199471,
+      "task_id": "R10B080"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 7.560209866110199,
+      "reference_tree_nodes": 15,
+      "std_y_train": 2.5229250153447285,
+      "task_id": "R10B081"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 6.511717677465429,
+      "reference_tree_nodes": 19,
+      "std_y_train": 1.7670074009014956,
+      "task_id": "R10B082"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 7.560209866110199,
+      "reference_tree_nodes": 15,
+      "std_y_train": 2.5229250153447285,
+      "task_id": "R10B083"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 6.511717677465429,
+      "reference_tree_nodes": 19,
+      "std_y_train": 1.7670074009014956,
+      "task_id": "R10B084"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 15.382376378691191,
+      "reference_tree_nodes": 18,
+      "std_y_train": 2.396261575386835,
+      "task_id": "R10B085"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 9.820294416326792,
+      "reference_tree_nodes": 22,
+      "std_y_train": 1.8609919694648915,
+      "task_id": "R10B086"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 15.382376378691191,
+      "reference_tree_nodes": 18,
+      "std_y_train": 2.396261575386835,
+      "task_id": "R10B087"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 9.820294416326792,
+      "reference_tree_nodes": 22,
+      "std_y_train": 1.8609919694648915,
+      "task_id": "R10B088"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 6.513381561353121,
+      "reference_tree_nodes": 15,
+      "std_y_train": 1.8653594144758139,
+      "task_id": "R10B089"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.288871004706071,
+      "reference_tree_nodes": 19,
+      "std_y_train": 1.4751380609662863,
+      "task_id": "R10B090"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 6.513381561353121,
+      "reference_tree_nodes": 15,
+      "std_y_train": 1.8653594144758139,
+      "task_id": "R10B091"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.288871004706071,
+      "reference_tree_nodes": 19,
+      "std_y_train": 1.4751380609662863,
+      "task_id": "R10B092"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.841999620000552,
+      "reference_tree_nodes": 16,
+      "std_y_train": 1.5783912167786442,
+      "task_id": "R10B093"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 6.1874517345568645,
+      "reference_tree_nodes": 20,
+      "std_y_train": 1.4903116963999763,
+      "task_id": "R10B094"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 5.841999620000552,
+      "reference_tree_nodes": 16,
+      "std_y_train": 1.5783912167786442,
+      "task_id": "R10B095"
+    },
+    {
+      "finite": true,
+      "max_abs_y_probe": 6.1874517345568645,
+      "reference_tree_nodes": 20,
+      "std_y_train": 1.4903116963999763,
+      "task_id": "R10B096"
+    }
+  ],
+  "n_tasks": 96
+}

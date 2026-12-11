@@ -1,0 +1,97 @@
+{
+  "tasks": 96,
+  "families": 24,
+  "seeds": [
+    17,
+    43,
+    59,
+    73,
+    101
+  ],
+  "seconds_per_native_search": 20,
+  "physical_cpus_per_fit": 1,
+  "threads_per_fit": 1,
+  "native_numeric_precision_bits": 64,
+  "training_points": 384,
+  "test_points": 512,
+  "extrapolation_points": 2048,
+  "manifest_sha256": "99e3bb50b6bdc1200a483b155b329f4d003cb50dfb974688d9b6f570e81faeab",
+  "scoring_manifest_sha256": "5ed7d52c5c5363657ca51b8ff38b94eead5b32cf7715dd8ef398fcce3f9b332c",
+  "frozen_scorer_sha256": "9091b3e7b7b510d823c16c4a941d9459c4541f71cbf42c24804fbafa0a069eac",
+  "operators": {
+    "binary": [
+      "+",
+      "-",
+      "*",
+      "/"
+    ],
+    "unary": [
+      "sin",
+      "cos",
+      "exp",
+      "log",
+      "sqrt"
+    ]
+  },
+  "methods": {
+    "formagp": {
+      "archived_score_sha256": "6e06223f985a9fc25271c7fdaab7667df7b8239dd3d58d695ac92996d21dd70e",
+      "fits": 480,
+      "public_package": "FormaGP 0.1.0",
+      "benchmark_native_source_commit": "154738ffc5a975ea35c4a726a5c2fccbda280a52",
+      "benchmark_native_archive_sha256": "b5cb6b5c4dfa162f03cc511705aafd925b63b044efeea03e0749f507c0ac7d76",
+      "public_repository": "https://github.com/TAO-MINGYU/FormaGP",
+      "public_frontend_commit": "dc94746dcaa690e17234d933c6011bb467f124ab",
+      "public_core_repository": "https://github.com/TAO-MINGYU/FormaGPCore.jl",
+      "public_core_commit": "4e7dab326168948534cb23f105282c07cec11e5f",
+      "public_core_tree_sha1": "8c4dc78672b7b91ba86e2ef23f65004873f93876",
+      "julia": "1.10.3",
+      "benchmark_search_runner_sha256": "a6180b180c944fd208576a13969207ff53195d918601b065dea10d1671e20499",
+      "verified_public_relation": "102 production Julia source files match after mechanical package renaming and omission of comment-only lines. The archived results were not rerun with the public front end."
+    },
+    "pysr": {
+      "archived_score_sha256": "4ebcfd74210e260d79a97250b256107aaa02202171eb07bcd6214ba6ce12854a",
+      "fits": 480,
+      "public_package": "PySR 2.0.0b3",
+      "native_package": "SymbolicRegression.jl 2.0.0-beta.8",
+      "native_tree_sha1": "f79723768635d6a4d3a0161c3306be0e159a311d",
+      "julia": "1.10.3",
+      "benchmark_search_runner_sha256": "6a6116e867d4329ca893799fa5d89edd8f492fa4c6d181cc05cea8e71430602f"
+    },
+    "operon": {
+      "archived_score_sha256": "0b2f163e14eac22ac9f794a760e1b846dd34f5e56b032c8e53da5b939b3a0962",
+      "fits": 480,
+      "public_package": "pyoperon 0.6.1",
+      "bindings_commit": "621c9ae17882b83740ad2dbf1ef2e820f63469da",
+      "native_commit": "5a1c93769ca89a34c9a4fdc8948eecb413ae1f15",
+      "compiler": "GCC 16.2.0",
+      "build_precision_flag": "USE_SINGLE_PRECISION=OFF",
+      "benchmark_search_runner_sha256": "8534d6b43851f414ba4ae706d115919d92db86f9af433c80e3af57129138013d"
+    }
+  },
+  "reconstruction": {
+    "previous_release_commit": "807c32c5b50466fa568ee51fb6d698ee55cbb307",
+    "search_evidence": "Original search archives and frozen datasets. No searches were rerun.",
+    "audit_evidence": "The symbolic audit was rerun from the preserved original candidate records when recreating this repository.",
+    "original_extended_candidates": 175,
+    "original_timed_checks_completed": 107,
+    "original_interval_counterexamples": 68
+  },
+  "symbolic_audit": {
+    "initial_symbolic_limit_seconds": 1,
+    "extended_limit_seconds": 60.0,
+    "sympy": "1.13.3",
+    "interval_library": "mpmath 1.3.0",
+    "interval_decimal_precision": 60,
+    "extended_candidates": 175,
+    "structural_and_identity_checks_completed": 107,
+    "completed_by_interval_counterexample": 68,
+    "remaining_timeouts": 0,
+    "scorer_sha256": "974fb35f9700dca69e66e14a96253a828b5d76b9fa0eedce45d372bc9d3b84a7",
+    "decision_rule": "Keep the archived two-domain and structural criteria. After structural checks, a nonzero outward residual interval at a held-out point rules out exact identity.",
+    "receipts": {
+      "extended-symbolic.json": "2545159c290e5aaa11fddb460929d88d6720bc89267bca93c185f54ebf33b312",
+      "interval-counterexamples.json": "540d9e5a397d9b3d98ceae7253fc4b1b9dfddbd5f878948442c3dd2618c28caa"
+    }
+  }
+}

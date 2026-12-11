@@ -1,0 +1,52 @@
+{
+  "candidate_code_read": false,
+  "design_lock_unchanged": true,
+  "difficulty_claim": "preregistered medium/hard strata; no recovery-based case selection",
+  "direct_template_replay": "passed_rtol_1e-13_atol_1e-13",
+  "family_difficulty_counts": {
+    "composition": {
+      "hard": 2,
+      "medium": 2
+    },
+    "constants": {
+      "hard": 2,
+      "medium": 2
+    },
+    "control": {
+      "basic": 4
+    },
+    "coupling": {
+      "hard": 2,
+      "medium": 2
+    },
+    "diversity": {
+      "hard": 2,
+      "medium": 2
+    },
+    "rational": {
+      "hard": 2,
+      "medium": 2
+    }
+  },
+  "finite_nonconstant": "passed",
+  "group_counts": {
+    "composition": 16,
+    "constants": 16,
+    "control": 16,
+    "coupling": 16,
+    "diversity": 16,
+    "rational": 16
+  },
+  "manifest_scoring_npz_byte_rebuild": "passed",
+  "n_families": 24,
+  "n_tasks": 96,
+  "old_exclusions_used": "opaque fingerprints only",
+  "paired_active_inputs": "bitwise_equal_all_four_conditions",
+  "prior_holdout_truth_or_outcomes_read": false,
+  "probe_outside_training_box": "all_rows",
+  "representable_within_maxsize_30": true,
+  "schema_version": "gpsr-bank-v1",
+  "scope": "round10_generation_only_no_searches",
+  "split": "blind",
+  "unique_rows_within_each_dataset": "passed"
+}

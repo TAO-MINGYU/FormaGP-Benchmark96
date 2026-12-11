@@ -1,0 +1,868 @@
+{
+  "prefix": "R10B",
+  "seed": 20261203109,
+  "families": [
+    {
+      "family_id": "R10B_F01",
+      "group": "control",
+      "difficulty": "basic",
+      "coverage": [
+        "univariate_low_order_algebra",
+        "two_terms"
+      ],
+      "template": "a*x1**4+b",
+      "bounds": [
+        [
+          -1.5,
+          1.5
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1
+      },
+      "real": {
+        "a": 1.37,
+        "b": -0.79
+      },
+      "substructures": [
+        "x1**4"
+      ]
+    },
+    {
+      "family_id": "R10B_F02",
+      "group": "control",
+      "difficulty": "basic",
+      "coverage": [
+        "bivariate_low_order_algebra",
+        "two_terms"
+      ],
+      "template": "a*x1*x1+b*x1*x2*x2",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1
+      },
+      "real": {
+        "a": 1.43,
+        "b": -0.81
+      },
+      "substructures": [
+        "x1*x1",
+        "x1*x2*x2"
+      ]
+    },
+    {
+      "family_id": "R10B_F03",
+      "group": "control",
+      "difficulty": "basic",
+      "coverage": [
+        "short_univariate_link",
+        "single_term"
+      ],
+      "template": "a*sqrt(x1*x1+b*x1)",
+      "bounds": [
+        [
+          0.8,
+          3.2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1
+      },
+      "real": {
+        "a": 1.53,
+        "b": 0.73
+      },
+      "substructures": [
+        "x1*x1+b*x1"
+      ]
+    },
+    {
+      "family_id": "R10B_F04",
+      "group": "control",
+      "difficulty": "basic",
+      "coverage": [
+        "short_bivariate_link",
+        "single_term"
+      ],
+      "template": "a*sin(x1/x2)",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          0.8,
+          3.2
+        ]
+      ],
+      "simple": {
+        "a": 2
+      },
+      "real": {
+        "a": 1.67
+      },
+      "substructures": [
+        "x1/x2"
+      ]
+    },
+    {
+      "family_id": "R10B_F05",
+      "group": "composition",
+      "difficulty": "medium",
+      "coverage": [
+        "two_nonlinear_layers",
+        "shared_input_background"
+      ],
+      "template": "a*sqrt(b+sin(c*x1))+d*x1",
+      "bounds": [
+        [
+          -2,
+          2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "real": {
+        "a": 1.39,
+        "b": 1.87,
+        "c": 2.13,
+        "d": -0.37
+      },
+      "substructures": [
+        "sin(c*x1)",
+        "sqrt(b+sin(c*x1))"
+      ]
+    },
+    {
+      "family_id": "R10B_F06",
+      "group": "composition",
+      "difficulty": "medium",
+      "coverage": [
+        "two_nonlinear_layers",
+        "short_additive_inner"
+      ],
+      "template": "a*log(b+sqrt(x1)+c*x1)",
+      "bounds": [
+        [
+          0.8,
+          3.2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 1
+      },
+      "real": {
+        "a": 1.47,
+        "b": 0.73,
+        "c": 0.83
+      },
+      "substructures": [
+        "sqrt(x1)",
+        "b+sqrt(x1)+c*x1"
+      ]
+    },
+    {
+      "family_id": "R10B_F07",
+      "group": "composition",
+      "difficulty": "hard",
+      "coverage": [
+        "three_nonlinear_layers",
+        "bounded_periodic_inner"
+      ],
+      "template": "a*sqrt(b+exp(c*cos(d*x1)))+e",
+      "bounds": [
+        [
+          -2,
+          2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 2,
+        "e": 1
+      },
+      "real": {
+        "a": 1.59,
+        "b": 0.81,
+        "c": 0.67,
+        "d": 2.13,
+        "e": -0.31
+      },
+      "substructures": [
+        "cos(d*x1)",
+        "exp(c*cos(d*x1))"
+      ]
+    },
+    {
+      "family_id": "R10B_F08",
+      "group": "composition",
+      "difficulty": "hard",
+      "coverage": [
+        "three_nonlinear_layers",
+        "periodic_outer_layer"
+      ],
+      "template": "a*cos(b*exp(c*sqrt(x1+d)))+e",
+      "bounds": [
+        [
+          0.8,
+          3.2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 2,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "real": {
+        "a": 1.73,
+        "b": 2.13,
+        "c": 0.47,
+        "d": 0.79,
+        "e": -0.43
+      },
+      "substructures": [
+        "sqrt(x1+d)",
+        "exp(c*sqrt(x1+d))"
+      ]
+    },
+    {
+      "family_id": "R10B_F09",
+      "group": "coupling",
+      "difficulty": "medium",
+      "coverage": [
+        "two_stage_coupling",
+        "cross_variable_envelope",
+        "shared_input_phase"
+      ],
+      "template": "a*(x1+b*x2)*cos(c*x1)+d",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 2,
+        "d": 1
+      },
+      "real": {
+        "a": 1.37,
+        "b": 0.79,
+        "c": 2.13,
+        "d": -0.41
+      },
+      "substructures": [
+        "x1+b*x2",
+        "cos(c*x1)"
+      ]
+    },
+    {
+      "family_id": "R10B_F10",
+      "group": "coupling",
+      "difficulty": "medium",
+      "coverage": [
+        "two_stage_coupling",
+        "cross_variable_log_argument",
+        "shared_input_denominator"
+      ],
+      "template": "a*log(b+x1*x2)/(c+x2)+d",
+      "bounds": [
+        [
+          0.5,
+          2.5
+        ],
+        [
+          0.5,
+          2.5
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "real": {
+        "a": 1.61,
+        "b": 0.83,
+        "c": 0.73,
+        "d": -0.37
+      },
+      "substructures": [
+        "log(b+x1*x2)",
+        "c+x2"
+      ]
+    },
+    {
+      "family_id": "R10B_F11",
+      "group": "coupling",
+      "difficulty": "hard",
+      "coverage": [
+        "three_stage_coupling",
+        "nonlinear_cross_variable_phase",
+        "shared_input_background"
+      ],
+      "template": "a*sin(b*x1+c*sqrt(x2+d))+e*x1",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          0.8,
+          3.2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "real": {
+        "a": 1.43,
+        "b": 2.13,
+        "c": 0.83,
+        "d": 0.73,
+        "e": -0.31
+      },
+      "substructures": [
+        "sqrt(x2+d)",
+        "b*x1+c*sqrt(x2+d)"
+      ]
+    },
+    {
+      "family_id": "R10B_F12",
+      "group": "coupling",
+      "difficulty": "hard",
+      "coverage": [
+        "three_stage_coupling",
+        "nonlinear_product",
+        "nested_envelope"
+      ],
+      "template": "a*sqrt(b+exp(c*x1))*log(x2+d)+e",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          0.8,
+          3.2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "real": {
+        "a": 1.57,
+        "b": 0.79,
+        "c": 0.67,
+        "d": 0.73,
+        "e": -0.41
+      },
+      "substructures": [
+        "sqrt(b+exp(c*x1))",
+        "log(x2+d)"
+      ]
+    },
+    {
+      "family_id": "R10B_F13",
+      "group": "constants",
+      "difficulty": "medium",
+      "coverage": [
+        "same_input_envelope_phase",
+        "low_frequency",
+        "long_decimal_constants"
+      ],
+      "template": "a*cos(b*x1+c)/(d+x1)+e",
+      "bounds": [
+        [
+          0.5,
+          2.5
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 2,
+        "c": 0.5,
+        "d": 1,
+        "e": 1
+      },
+      "real": {
+        "a": 1.71928364,
+        "b": 2.31928461,
+        "c": 0.47193826,
+        "d": 0.71382947,
+        "e": -0.81927364
+      },
+      "substructures": [
+        "b*x1+c",
+        "d+x1"
+      ]
+    },
+    {
+      "family_id": "R10B_F14",
+      "group": "constants",
+      "difficulty": "medium",
+      "coverage": [
+        "same_input_nonlinear_interaction",
+        "modest_scale",
+        "long_decimal_constants"
+      ],
+      "template": "a*x1*exp(b*x1*x1)+c",
+      "bounds": [
+        [
+          -1.5,
+          1.5
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": -0.5,
+        "c": 1
+      },
+      "real": {
+        "a": 1.83927164,
+        "b": -0.37192847,
+        "c": -0.31928461
+      },
+      "substructures": [
+        "exp(b*x1*x1)"
+      ]
+    },
+    {
+      "family_id": "R10B_F15",
+      "group": "constants",
+      "difficulty": "hard",
+      "coverage": [
+        "same_input_envelope_phase",
+        "high_frequency",
+        "nonlinear_envelope",
+        "linear_background"
+      ],
+      "template": "a*log(x1+b)*cos(c*x1+d)+e*x1",
+      "bounds": [
+        [
+          0.5,
+          2.5
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 16,
+        "d": 0.5,
+        "e": 1
+      },
+      "real": {
+        "a": 1.57381926,
+        "b": 0.71382947,
+        "c": 17.37192846,
+        "d": 0.37192846,
+        "e": -0.31928461
+      },
+      "substructures": [
+        "log(x1+b)",
+        "c*x1+d"
+      ]
+    },
+    {
+      "family_id": "R10B_F16",
+      "group": "constants",
+      "difficulty": "hard",
+      "coverage": [
+        "same_input_phase_interaction",
+        "high_frequency_chirp",
+        "parameter_scale_separation",
+        "linear_background"
+      ],
+      "template": "a*cos(b*x1*x1+c*x1)+d*x1",
+      "bounds": [
+        [
+          0.1,
+          1.2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 20,
+        "c": 1,
+        "d": 1
+      },
+      "real": {
+        "a": 1.73918264,
+        "b": 21.31928461,
+        "c": 1.37192846,
+        "d": -0.37192846
+      },
+      "substructures": [
+        "b*x1*x1+c*x1"
+      ]
+    },
+    {
+      "family_id": "R10B_F17",
+      "group": "rational",
+      "difficulty": "medium",
+      "coverage": [
+        "two_stage_rational",
+        "affine_numerator",
+        "nonlinear_denominator"
+      ],
+      "template": "(a*x1+b)/(c+sqrt(x2+d))",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          0.8,
+          3.2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "real": {
+        "a": 1.37,
+        "b": -0.79,
+        "c": 0.83,
+        "d": 0.73
+      },
+      "substructures": [
+        "a*x1+b",
+        "c+sqrt(x2+d)"
+      ]
+    },
+    {
+      "family_id": "R10B_F18",
+      "group": "rational",
+      "difficulty": "medium",
+      "coverage": [
+        "two_stage_rational",
+        "cross_variable_denominator",
+        "shared_input_numerator"
+      ],
+      "template": "a*exp(b*x1)/(c+x1*x2)+d",
+      "bounds": [
+        [
+          0.5,
+          2.5
+        ],
+        [
+          0.5,
+          2.5
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 0.5,
+        "c": 1,
+        "d": 1
+      },
+      "real": {
+        "a": 1.61,
+        "b": 0.37,
+        "c": 0.81,
+        "d": -0.43
+      },
+      "substructures": [
+        "exp(b*x1)",
+        "c+x1*x2"
+      ]
+    },
+    {
+      "family_id": "R10B_F19",
+      "group": "rational",
+      "difficulty": "hard",
+      "coverage": [
+        "three_stage_rational",
+        "two_nonlinear_branches",
+        "quadratic_inner_denominator"
+      ],
+      "template": "(a+sin(b*x1))/(c+exp(d*x2*x2))+e",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 0.25,
+        "e": 1
+      },
+      "real": {
+        "a": 1.53,
+        "b": 2.13,
+        "c": 0.87,
+        "d": 0.27193846,
+        "e": -0.41
+      },
+      "substructures": [
+        "a+sin(b*x1)",
+        "c+exp(d*x2*x2)"
+      ]
+    },
+    {
+      "family_id": "R10B_F20",
+      "group": "rational",
+      "difficulty": "hard",
+      "coverage": [
+        "three_stage_rational",
+        "nested_numerator",
+        "external_denominator"
+      ],
+      "template": "a*sqrt(b+log(x1+c))/(d+x2)+e",
+      "bounds": [
+        [
+          0.8,
+          3.2
+        ],
+        [
+          0.5,
+          2.5
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "real": {
+        "a": 1.47,
+        "b": 1.71,
+        "c": 0.83,
+        "d": 0.79,
+        "e": -0.37
+      },
+      "substructures": [
+        "sqrt(b+log(x1+c))",
+        "d+x2"
+      ]
+    },
+    {
+      "family_id": "R10B_F21",
+      "group": "diversity",
+      "difficulty": "medium",
+      "coverage": [
+        "three_additive_components",
+        "two_nonlinear_components",
+        "independent_inputs"
+      ],
+      "template": "a*x1+b*cos(c*x2)+d*log(e+x3*x3)",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 2,
+        "d": 1,
+        "e": 1
+      },
+      "real": {
+        "a": 1.37,
+        "b": -0.91,
+        "c": 2.13,
+        "d": 1.17,
+        "e": 0.79
+      },
+      "substructures": [
+        "a*x1",
+        "cos(c*x2)",
+        "log(e+x3*x3)"
+      ]
+    },
+    {
+      "family_id": "R10B_F22",
+      "group": "diversity",
+      "difficulty": "medium",
+      "coverage": [
+        "three_additive_components",
+        "two_nonlinear_components",
+        "independent_inputs"
+      ],
+      "template": "a*x1*x1+b*sqrt(x2+c)+d/(e+x3*x3)",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          0.8,
+          3.2
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "real": {
+        "a": 1.53,
+        "b": -0.83,
+        "c": 0.71,
+        "d": 1.13,
+        "e": 0.79
+      },
+      "substructures": [
+        "x1*x1",
+        "sqrt(x2+c)",
+        "e+x3*x3"
+      ]
+    },
+    {
+      "family_id": "R10B_F23",
+      "group": "diversity",
+      "difficulty": "hard",
+      "coverage": [
+        "three_additive_components",
+        "two_nonlinear_components",
+        "cross_variable_phase",
+        "shared_input_background"
+      ],
+      "template": "a*cos(b*x1+x2)+c*sqrt(x3+d)+e*x2",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          0.8,
+          3.2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 2,
+        "c": 1,
+        "d": 1,
+        "e": 1
+      },
+      "real": {
+        "a": 1.67,
+        "b": 2.13,
+        "c": -0.89,
+        "d": 0.81,
+        "e": 0.73
+      },
+      "substructures": [
+        "cos(b*x1+x2)",
+        "sqrt(x3+d)",
+        "e*x2"
+      ]
+    },
+    {
+      "family_id": "R10B_F24",
+      "group": "diversity",
+      "difficulty": "hard",
+      "coverage": [
+        "three_additive_components",
+        "two_nonlinear_components",
+        "nested_component"
+      ],
+      "template": "a*log(b+exp(c*x1))+d*cos(e*x2)+f*x3",
+      "bounds": [
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "simple": {
+        "a": 2,
+        "b": 1,
+        "c": 0.5,
+        "d": 1,
+        "e": 2,
+        "f": 1
+      },
+      "real": {
+        "a": 1.43,
+        "b": 0.87,
+        "c": 0.67,
+        "d": -0.91,
+        "e": 2.13,
+        "f": 1.13
+      },
+      "substructures": [
+        "log(b+exp(c*x1))",
+        "cos(e*x2)",
+        "f*x3"
+      ]
+    }
+  ]
+}

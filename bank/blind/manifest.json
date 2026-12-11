@@ -1,0 +1,1547 @@
+{
+  "data_path_base": "bank_root",
+  "generator_sha256": "da0dd4abe239fdd29a50e382f17c776f6806513b6becca35aaf79917b673078c",
+  "group_counts": {
+    "composition": 16,
+    "constants": 16,
+    "control": 16,
+    "coupling": 16,
+    "diversity": 16,
+    "rational": 16
+  },
+  "independent_unit": "formula_family",
+  "n_families": 24,
+  "n_tasks": 96,
+  "operator_profile": {
+    "binary": [
+      "+",
+      "-",
+      "*",
+      "/"
+    ],
+    "unary": [
+      "sin",
+      "cos",
+      "exp",
+      "log",
+      "sqrt"
+    ]
+  },
+  "schema_version": "gpsr-bank-v1",
+  "spec_sha256": "4d477a396fc6b892c91ddc9378f7080380d14b9e3b104a81a7357197c164c2be",
+  "split": "blind",
+  "tasks": [
+    {
+      "data_path": "blind/data/R10B001.npz",
+      "data_seed": 20261204118,
+      "data_sha256": "d1de73591b1639d2b26551a62122a07202e1dbe8276df305b9d63d680c681cb7",
+      "group": "control",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B001",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B002.npz",
+      "data_seed": 20261204118,
+      "data_sha256": "38514e2dafa6b7e63707feae0b5c17563e6e1502d5a67075ba5a1dd255909f3d",
+      "group": "control",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B002",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B003.npz",
+      "data_seed": 20261204118,
+      "data_sha256": "a88fa3e9a3ce461f9b763ec11e792bdd269550104953a6450bb5166097327086",
+      "group": "control",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B003",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B004.npz",
+      "data_seed": 20261204118,
+      "data_sha256": "1af496ba88a60d335c56a1135c4b935be0751e2d1f0b8a3d183dbd5111eac631",
+      "group": "control",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B004",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B005.npz",
+      "data_seed": 20261205127,
+      "data_sha256": "484abd3c7863cb5892c1086d28c94820745628a893fdfa46efc1ea5f3b0581c9",
+      "group": "control",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B005",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B006.npz",
+      "data_seed": 20261205127,
+      "data_sha256": "735da70bc3467bc1673f3cc9a877854595ddaaaf3442a85bd84b6a2a9478a466",
+      "group": "control",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B006",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B007.npz",
+      "data_seed": 20261205127,
+      "data_sha256": "ca2d9a86b44a7f879943c6c9e5e3fa76d29714773e2619c257361ccfbe131657",
+      "group": "control",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B007",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B008.npz",
+      "data_seed": 20261205127,
+      "data_sha256": "a91c06439592717f4679a5690ae9d6d4f408b2d395fe7ef257d0975cf3e2686d",
+      "group": "control",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B008",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B009.npz",
+      "data_seed": 20261206136,
+      "data_sha256": "c097103f3fadaef8f11eba04745d3ca1b455f394b7db2e1494086affbea61699",
+      "group": "control",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B009",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B010.npz",
+      "data_seed": 20261206136,
+      "data_sha256": "9cf5e0a4108c23777d628760f9bcaf14ea17029f4d8ee13cb04de7cfa7a6a33a",
+      "group": "control",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B010",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B011.npz",
+      "data_seed": 20261206136,
+      "data_sha256": "c89858d7b386c530cfdba435a338ee72b9d81f006970ae2995439b697794c8c5",
+      "group": "control",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B011",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B012.npz",
+      "data_seed": 20261206136,
+      "data_sha256": "f80e7072f0fd4828e412c17dedaa0ac68f54b3636e28553b38b740f2a37ee076",
+      "group": "control",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B012",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B013.npz",
+      "data_seed": 20261207145,
+      "data_sha256": "557b795ac0b86566787d96836035b690450efb976d8650a6f9cd0ce097aa6158",
+      "group": "control",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B013",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B014.npz",
+      "data_seed": 20261207145,
+      "data_sha256": "784af5c7b96154d98e10cee052aaf79ddc03c4d0b179905683913af6d93d0203",
+      "group": "control",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B014",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B015.npz",
+      "data_seed": 20261207145,
+      "data_sha256": "3256e4adc34a35600abfe35689d7239349860f3d32b26ccc1b6dfa2ca4c9165f",
+      "group": "control",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B015",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B016.npz",
+      "data_seed": 20261207145,
+      "data_sha256": "a046ce91aa65e00349b1c7481f0f17ce3defa519fc48350380c5bcd81cac0dc6",
+      "group": "control",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B016",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B017.npz",
+      "data_seed": 20261208154,
+      "data_sha256": "62407e40a6011ae70b94d02700196041750af5ad68836c2d10ae6c0254d5f14c",
+      "group": "composition",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B017",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B018.npz",
+      "data_seed": 20261208154,
+      "data_sha256": "6dadf7bc187ba7c4946770f9409fd06a461dcf27984b0757da81aa1b13176b69",
+      "group": "composition",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B018",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B019.npz",
+      "data_seed": 20261208154,
+      "data_sha256": "1ec6ba49f07a262f2dcab3d9f38b0ceb8fc09a89b14b9c740e6cc57cd5849d2d",
+      "group": "composition",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B019",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B020.npz",
+      "data_seed": 20261208154,
+      "data_sha256": "b69241e6747682db908188237f6bf93af4ead4b561a2dd5bf3bd2837e48a9a35",
+      "group": "composition",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B020",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B021.npz",
+      "data_seed": 20261209163,
+      "data_sha256": "9b577ef603a99c83a0ee14e7fabe30140cdfdef5459e46c3caa905fa77f757c4",
+      "group": "composition",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B021",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B022.npz",
+      "data_seed": 20261209163,
+      "data_sha256": "928fcf8b52194752b8ded0dc4f3c05ec97c4a54ab590341f8670ffeb8dd7fb50",
+      "group": "composition",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B022",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B023.npz",
+      "data_seed": 20261209163,
+      "data_sha256": "3276fa29328a0e9a8c529598ef133c3f245e291d7db894690dd6c7e75ff707da",
+      "group": "composition",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B023",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B024.npz",
+      "data_seed": 20261209163,
+      "data_sha256": "d1ee145a34037f88a5a746536222c2b2cc0a30d8081af560a5758067783ddb53",
+      "group": "composition",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B024",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B025.npz",
+      "data_seed": 20261210172,
+      "data_sha256": "b1c56c00737d58636c81a4063151be5fafdb956d68725affeaabe9b7d65bf9f4",
+      "group": "composition",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B025",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B026.npz",
+      "data_seed": 20261210172,
+      "data_sha256": "7c68a6f6869e0477f2fe5de4585009e93791e6867f3070fd1b5fd3b9168a1ffb",
+      "group": "composition",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B026",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B027.npz",
+      "data_seed": 20261210172,
+      "data_sha256": "1fe70c4ad3e9205dedd4d2378b72ce2e531d00cca60506bb5db5b6bc90f93208",
+      "group": "composition",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B027",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B028.npz",
+      "data_seed": 20261210172,
+      "data_sha256": "e3e6a9fac07560632e7cbfdcf438383e281069579a8ca3df23236ccf9e10b37a",
+      "group": "composition",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B028",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B029.npz",
+      "data_seed": 20261211181,
+      "data_sha256": "a3099b5e609422fc2445a0ce4cf7e102b13372f10953e56b616ce9e7d81bf9b1",
+      "group": "composition",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B029",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B030.npz",
+      "data_seed": 20261211181,
+      "data_sha256": "58b622900d19e32abaac2c880e4d7cf5500cf97089256af4a7981b0d9b6f5dc2",
+      "group": "composition",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B030",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B031.npz",
+      "data_seed": 20261211181,
+      "data_sha256": "7ab29be818414f91555346a6ae486d117f6bc7d16a74d8a69b90954026f2eea3",
+      "group": "composition",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B031",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B032.npz",
+      "data_seed": 20261211181,
+      "data_sha256": "b9d0b921eda9012a0c8fe23d760aea6f3900decccab7b3e8ac37c8be518e79b7",
+      "group": "composition",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B032",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B033.npz",
+      "data_seed": 20261212190,
+      "data_sha256": "ea1f78eff69b9bbd5a4ebfdfd2ef2557bbb2d4fe32952d87dc855f3b0765c0fd",
+      "group": "coupling",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B033",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B034.npz",
+      "data_seed": 20261212190,
+      "data_sha256": "0119ae673a234fd3f7c6e4e273f344afb6df665cbb70e52a974c48ddd8cffdfc",
+      "group": "coupling",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B034",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B035.npz",
+      "data_seed": 20261212190,
+      "data_sha256": "b48c0539fc167961f7d022c92e5c0f9961b4165a06f5a751dc43085899a3736a",
+      "group": "coupling",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B035",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B036.npz",
+      "data_seed": 20261212190,
+      "data_sha256": "888c1ab0b21e3b1093a478b9e61f5dbd77a86e7bb30b3ecd1f4a9a96c101af4e",
+      "group": "coupling",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B036",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B037.npz",
+      "data_seed": 20261213199,
+      "data_sha256": "2642a35bec49bf399cff6570b6505fff824a08d494de48768b7bc9b8259e1ba7",
+      "group": "coupling",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B037",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B038.npz",
+      "data_seed": 20261213199,
+      "data_sha256": "f0d6b8194f68da0812f293108cccf02dcd3b9d680c8dfaaded5b7ecdd7a667fb",
+      "group": "coupling",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B038",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B039.npz",
+      "data_seed": 20261213199,
+      "data_sha256": "40489336b8954daf6c83d8ae70549ba79b1da2ab353c91a5bfda9d5cdbe71dd0",
+      "group": "coupling",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B039",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B040.npz",
+      "data_seed": 20261213199,
+      "data_sha256": "670ec2e04e2aca1d724ceb19fa0891d9fbcea96d826d7c447977c0415aed9da9",
+      "group": "coupling",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B040",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B041.npz",
+      "data_seed": 20261214208,
+      "data_sha256": "8d4fd5d94a71022874f26c14c7e22f97c118828a85103b9e902cc9548c35e08b",
+      "group": "coupling",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B041",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B042.npz",
+      "data_seed": 20261214208,
+      "data_sha256": "eef1f747431f5ed6b2e7e1c57243a80b8d1e85a16009de358b62eee3b84b493e",
+      "group": "coupling",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B042",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B043.npz",
+      "data_seed": 20261214208,
+      "data_sha256": "b6c62c84805e050df1c63df3dcfb800ea1a536831cbe4186ae46a7a8496c0b93",
+      "group": "coupling",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B043",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B044.npz",
+      "data_seed": 20261214208,
+      "data_sha256": "276f01ac879925931c776e5955dced28df78ba96f26349044f7fe1d14e137878",
+      "group": "coupling",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B044",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B045.npz",
+      "data_seed": 20261215217,
+      "data_sha256": "b4deccceca4b976c91c6a1fe80440b45af971fb75a7bcb151513d7fd79c68b36",
+      "group": "coupling",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B045",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B046.npz",
+      "data_seed": 20261215217,
+      "data_sha256": "27162cf6b2eacd315c7f90c1348f3d32a857936bf0c245079715c464b87b80db",
+      "group": "coupling",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B046",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B047.npz",
+      "data_seed": 20261215217,
+      "data_sha256": "53d9b048ee41f691ef8ec36c6a17f524a2eb1de33d5790c3f91270ec9e82e4c3",
+      "group": "coupling",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B047",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B048.npz",
+      "data_seed": 20261215217,
+      "data_sha256": "5d74db1697d8883ab9604a27cebff0ec71474040ee8b3f94defa0476a163bb58",
+      "group": "coupling",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B048",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B049.npz",
+      "data_seed": 20261216226,
+      "data_sha256": "eb2abdd768f60b814a2a8b9799dfdd51d4882e5a1bc26b5af26f6c6af9081ef4",
+      "group": "constants",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B049",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B050.npz",
+      "data_seed": 20261216226,
+      "data_sha256": "db66d1dd7874c9f40ef6ea82ca51fbe864b241596cfddd262797a74c29078eb8",
+      "group": "constants",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B050",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B051.npz",
+      "data_seed": 20261216226,
+      "data_sha256": "b5a2de29baa16dc41f8f40ffeff6bab60a3c8138b5d2b30b97e7ac04175d4dcf",
+      "group": "constants",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B051",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B052.npz",
+      "data_seed": 20261216226,
+      "data_sha256": "eaa7a1c8bff82176a348002d76045a7a4870d97841e9769c5aa951d1423208b3",
+      "group": "constants",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B052",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B053.npz",
+      "data_seed": 20261217235,
+      "data_sha256": "c608ff2baf4d338b1886b995f61190150fd6b5c8d08b1f03bc49cebc67cdfbd4",
+      "group": "constants",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B053",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B054.npz",
+      "data_seed": 20261217235,
+      "data_sha256": "a1f1ca84b5686abe0eb70330d92bb2db853a2a5187fcca73c9bc5917ce3d017f",
+      "group": "constants",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B054",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B055.npz",
+      "data_seed": 20261217235,
+      "data_sha256": "a93d8c12adaefa0127c7e07b9b5f4a056c912d82c7d0af66f32c635817fe2638",
+      "group": "constants",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B055",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B056.npz",
+      "data_seed": 20261217235,
+      "data_sha256": "898fe02fcf53db8fab6f116ef9ccb61212172f5f0eac88b03647a99a1febdb5a",
+      "group": "constants",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B056",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B057.npz",
+      "data_seed": 20261218244,
+      "data_sha256": "bcdd47fdcc973d66d030a38b15ea043fb3344b62418b3283392d85a6137eaa91",
+      "group": "constants",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B057",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B058.npz",
+      "data_seed": 20261218244,
+      "data_sha256": "2cbfbaa02e6de520bdf2fddfcf1359760686694def3143ece1aa4216f6db1e7c",
+      "group": "constants",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B058",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B059.npz",
+      "data_seed": 20261218244,
+      "data_sha256": "7480df1145ecdf9c814654dcf88d5a9c6b672d19970cf8fce60507b8c7d42ad9",
+      "group": "constants",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B059",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B060.npz",
+      "data_seed": 20261218244,
+      "data_sha256": "2da52a45580641a3ab273e51f3155b495858529c0c734d77ba915909ceff9e7d",
+      "group": "constants",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B060",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B061.npz",
+      "data_seed": 20261219253,
+      "data_sha256": "6d58e12eab4e02b11ac651ff2e19632c1c5a6d249508aa6c7750e067030cbc9c",
+      "group": "constants",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B061",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B062.npz",
+      "data_seed": 20261219253,
+      "data_sha256": "8a262b887ca4c1b5cc15ee110f7a9c4489651182f8a7ae728bcb42b253bfd245",
+      "group": "constants",
+      "n_features": 1,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B062",
+      "variable_names": [
+        "x1"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B063.npz",
+      "data_seed": 20261219253,
+      "data_sha256": "6d8abdb6354d2ab4dd28ea2dbb76b175b983f9b1cca7434671425bb2cc2ec929",
+      "group": "constants",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B063",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B064.npz",
+      "data_seed": 20261219253,
+      "data_sha256": "e7ce4ff998afaf84a2723b819dd5cceffb08659611434a85d161e02f1eae2a09",
+      "group": "constants",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B064",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B065.npz",
+      "data_seed": 20261220262,
+      "data_sha256": "abf08e62cca82b8ba15506991dd07e1b5c35de5b60f4bac47e3a33ed1f21f3a2",
+      "group": "rational",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B065",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B066.npz",
+      "data_seed": 20261220262,
+      "data_sha256": "ef27ff7f2227ec68ed712fcb44db65182f7fe9677a9ee4ccbd837ca6105cffb7",
+      "group": "rational",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B066",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B067.npz",
+      "data_seed": 20261220262,
+      "data_sha256": "3631dc1d929a1c28ee42d3fafdb714f1061c51ad424db6e7cb1c00eb8bf20a95",
+      "group": "rational",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B067",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B068.npz",
+      "data_seed": 20261220262,
+      "data_sha256": "9ae58346d5f336fa730a45f2d14696f9c660b1f43c8a7425e64c9b5eae2044ee",
+      "group": "rational",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B068",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B069.npz",
+      "data_seed": 20261221271,
+      "data_sha256": "e2ec24bcdc37b5613e442f84512e6460963fcd0c3d20744b6e9fa3cbd4a02612",
+      "group": "rational",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B069",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B070.npz",
+      "data_seed": 20261221271,
+      "data_sha256": "3b375a4b095ffad345d4b238e502bc302b4b84d5b850c29df57fb0818ab2fa4e",
+      "group": "rational",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B070",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B071.npz",
+      "data_seed": 20261221271,
+      "data_sha256": "57deef712ff6708805c04a51ea1da580802db84f61c9d1ad7ef80fadf366a4ef",
+      "group": "rational",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B071",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B072.npz",
+      "data_seed": 20261221271,
+      "data_sha256": "d0cf408b9cb081d773cc4378e80d765c68da71f8caa99953b66e1c879887c121",
+      "group": "rational",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B072",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B073.npz",
+      "data_seed": 20261222280,
+      "data_sha256": "d67756bc20c9e69a826bb8603da3f33efa28e85c39f2a39c581618b0e9e28bda",
+      "group": "rational",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B073",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B074.npz",
+      "data_seed": 20261222280,
+      "data_sha256": "9e2f48d54740fd0fd728a13da3690164679582cf6188a0dd7e8c1ad216f9ba4d",
+      "group": "rational",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B074",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B075.npz",
+      "data_seed": 20261222280,
+      "data_sha256": "2734a8e2f1c6ce764e25dd0a1b51e0e81ae9cb4d0207c72822fd96ce233e6326",
+      "group": "rational",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B075",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B076.npz",
+      "data_seed": 20261222280,
+      "data_sha256": "39d926885486fcfda9947714740c46de080f5faa913027b7b424774905a09c78",
+      "group": "rational",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B076",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B077.npz",
+      "data_seed": 20261223289,
+      "data_sha256": "86e04d26fe115be1dd0ec035959d29e270eb10826f67ebb2d995cc4928e2793d",
+      "group": "rational",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B077",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B078.npz",
+      "data_seed": 20261223289,
+      "data_sha256": "3d4570b9b212a843d59b63319c4a22ef3d9a7ff8e042a9b4db5013e50f93d5d7",
+      "group": "rational",
+      "n_features": 2,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B078",
+      "variable_names": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B079.npz",
+      "data_seed": 20261223289,
+      "data_sha256": "af60810bbf2e31ee77619b1ad598188fa3279c16392143861a2646b976d38f31",
+      "group": "rational",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B079",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B080.npz",
+      "data_seed": 20261223289,
+      "data_sha256": "f708ad8501444a0b918a2a03e5c4d7dad0b496e0574d1434dac752e1399fc265",
+      "group": "rational",
+      "n_features": 4,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B080",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B081.npz",
+      "data_seed": 20261224298,
+      "data_sha256": "89c2eae9fd51db660a03dd15dda09fc5bc7062d18dd7e75902bdf391ff90cf6f",
+      "group": "diversity",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B081",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B082.npz",
+      "data_seed": 20261224298,
+      "data_sha256": "a758904d3ac7df13ac925069486a4c73b677aac7369d0ee3c6e220eefdd62a12",
+      "group": "diversity",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B082",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B083.npz",
+      "data_seed": 20261224298,
+      "data_sha256": "5fa3a24045842ab9733c550b677b5310aa4f6f255be78f839263a36736bec8d8",
+      "group": "diversity",
+      "n_features": 5,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B083",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B084.npz",
+      "data_seed": 20261224298,
+      "data_sha256": "2028371dbb9314d7a4d9bf7a74bee4ca537d6fa8f9ac78228f6375f7437da6ba",
+      "group": "diversity",
+      "n_features": 5,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B084",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B085.npz",
+      "data_seed": 20261225307,
+      "data_sha256": "6d1fc3d485b91554736371bb2350241baacae7e02cd397552f71c1166a68e072",
+      "group": "diversity",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B085",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B086.npz",
+      "data_seed": 20261225307,
+      "data_sha256": "149e51d30ee5dd4c889efce75207dd40cb3c0e82ddb2379dffe87d2b2e1a17e9",
+      "group": "diversity",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B086",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B087.npz",
+      "data_seed": 20261225307,
+      "data_sha256": "00cfb6224c9933a413cf0fbec113b1b4503a8b0b0d0e2405973a30a6e7520aa9",
+      "group": "diversity",
+      "n_features": 5,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B087",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B088.npz",
+      "data_seed": 20261225307,
+      "data_sha256": "71e4b888548633472b40819d6dc277e4ac164ad6d2b6bd47e5aa00ae80803f95",
+      "group": "diversity",
+      "n_features": 5,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B088",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B089.npz",
+      "data_seed": 20261226316,
+      "data_sha256": "45cca5c6dc995ac90f2d0ac30ad074cf2bbb88e8ad4a829b20e55d497f2c878e",
+      "group": "diversity",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B089",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B090.npz",
+      "data_seed": 20261226316,
+      "data_sha256": "f81860b5898caf4d430a8fd46ed93358566b3cb42a9f06459dc6576200953759",
+      "group": "diversity",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B090",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B091.npz",
+      "data_seed": 20261226316,
+      "data_sha256": "3ef318a1c166a4455f06ba7fc8fbc8609116dca102c847adba55eb9bfd7d6af4",
+      "group": "diversity",
+      "n_features": 5,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B091",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B092.npz",
+      "data_seed": 20261226316,
+      "data_sha256": "d0d654755b319db38f82580a395753536f8bb184b54b4b085bb7a7f3c1c901fd",
+      "group": "diversity",
+      "n_features": 5,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B092",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B093.npz",
+      "data_seed": 20261227325,
+      "data_sha256": "ac420ef12278e85fd65418e9379a763c89fe8c1ce28bb094e69588d2e059bcf0",
+      "group": "diversity",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B093",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B094.npz",
+      "data_seed": 20261227325,
+      "data_sha256": "c4e9090c9c76afd901ab191328213d959de79d0a3c5f6d5d7e9631a8affc552d",
+      "group": "diversity",
+      "n_features": 3,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B094",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B095.npz",
+      "data_seed": 20261227325,
+      "data_sha256": "272155830fdd47bd2ebcc986dffc2823c716640d4c1c024164105de45d0a3302",
+      "group": "diversity",
+      "n_features": 5,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B095",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ]
+    },
+    {
+      "data_path": "blind/data/R10B096.npz",
+      "data_seed": 20261227325,
+      "data_sha256": "f5b554ef2a0b546cdcebe921b93f67ef3d888f5502d263792ee4ab8b74267453",
+      "group": "diversity",
+      "n_features": 5,
+      "n_probe": 2048,
+      "n_test": 512,
+      "n_train": 384,
+      "task_id": "R10B096",
+      "variable_names": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ]
+    }
+  ]
+}
